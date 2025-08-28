@@ -24,7 +24,6 @@
 ## Reference
 * [Troubleshooting](Troubleshooting)
 * [FAQ](FAQ)
-* [API Reference](API-Reference)
 
 ## Support
 * [Discord Community](https://discord.gg/AkSw3D9h8b)
