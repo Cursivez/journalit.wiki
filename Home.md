@@ -1,9 +1,9 @@
-# Journalit Trading Journal Plugin
+# Journalit Owner's Manual
 
 > **⚠️ Documentation Work in Progress**  
-> These docs are currently being updated and verified. Information may be incomplete or inaccurate. Please check back soon for finalized documentation.
+> We're actively updating these docs. Some information may be incomplete. Check back soon for the complete guide.
 
-Welcome to the official documentation for Journalit, a professional-grade trading journal plugin for Obsidian that transforms your vault into a comprehensive trading analytics platform.
+Journalit is a trading journal plugin built for Obsidian. Instead of scattered spreadsheets or expensive SaaS tools, you get a local-first journal that grows with your trading.
 
 ## Quick Navigation
 
@@ -35,36 +35,33 @@ Welcome to the official documentation for Journalit, a professional-grade tradin
 - [API Reference](API-Reference) - Developer documentation
 - [Migration Guide](Migration) - Import from other trading journals
 
-## Overview
+## What is Journalit?
 
-Journalit is a **local-first trading journal plugin** for Obsidian that provides:
+Journalit transforms your Obsidian vault into a professional trading journal. Your data stays local, your insights stay private, and your journal evolves with your trading style.
 
-- **Comprehensive Analytics** - Performance charts, drawdown analysis, win rates
-- **Local Data Storage** - All data stays secure in your Obsidian vault
-- **Customizable Dashboard** - Drag-and-drop widgets and layouts
-- **No Code Required** - Simple setup and configuration
-- **Real-time Updates** - Live performance tracking
-- **Community Integration** - Connect with other traders
+**Core capabilities:**
+- Log trades with full context and psychology notes
+- Track performance with real-time analytics
+- Sync automatically with MetaTrader 5
+- Export data for taxes or external analysis
+- Customize everything to match your workflow
 
-## Key Features
+**Built for traders who want:**
+- Complete data ownership (no cloud dependencies)
+- Professional-grade analytics without subscription fees  
+- Integration with existing note-taking workflows
+- Flexibility to adapt as trading style evolves
 
-### For Day Traders
-- Fast trade entry with keyboard shortcuts
-- Real-time P&L tracking
-- Intraday performance analytics
-- Setup-based performance analysis
+## Getting Started
 
-### For Swing Traders
-- Comprehensive trade notes and analysis
-- Long-term performance tracking
-- Account drawdown monitoring
-- Portfolio-level analytics
+**New to Journalit?** Start here:
+1. [Install the plugin](Installation) via BRAT (takes 2 minutes)
+2. [Complete the quick setup](Quick-Start) to log your first trade
+3. [Connect your accounts](Authentication) for cloud sync (optional)
 
-### For All Traders
-- **Local-first approach** - Your data never leaves your device
-- **Obsidian integration** - Works with your existing notes and workflow
-- **Multiple asset classes** - Forex, stocks, crypto, futures support
-- **Psychology tracking** - Monitor emotions and behavioral patterns
+**Coming from another tool?** Check the [Migration Guide](Migration) to import your existing data.
+
+**Need help?** Join our [Discord community](https://discord.gg/AkSw3D9h8b) where experienced traders share workflows and tips.
 
 ## Current Status
 

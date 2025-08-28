@@ -1,37 +1,36 @@
-# Installation Guide
+# Installing Journalit
 
-This guide will walk you through installing the Journalit plugin for Obsidian.
+You'll need Obsidian with community plugins enabled. If you're new to Obsidian plugins, don't worry - we'll guide you through everything.
 
-## Prerequisites
+## What you need first
 
-- **Obsidian** installed on your device ([Download here](https://obsidian.md/download))
-- **Community plugins enabled** in your Obsidian settings
-- An **active internet connection** for initial setup
+- [Obsidian](https://obsidian.md/download) installed and running
+- Community plugins turned on (we'll show you how)
+- Internet connection for the initial setup
 
-## Method 1: BRAT Installation (Recommended)
+## Install via BRAT (recommended)
 
-BRAT (Beta Reviewers Auto-update Tool) is the easiest way to install and keep Journalit updated during beta.
+BRAT handles beta plugins like Journalit. It's the fastest way to get up and running.
 
-### Step 1: Install BRAT Plugin
+**First, get BRAT:**
+1. In Obsidian, open Settings (the gear icon)
+2. Go to Community Plugins → Browse  
+3. Search for "BRAT" and install it
+4. Enable BRAT in your plugins list
 
-1. Open Obsidian and go to **Settings** (gear icon)
-2. Navigate to **Community Plugins** → **Browse**
-3. Search for **"BRAT"** and install the [BRAT plugin](https://github.com/TfTHacker/obsidian42-brat)
-4. **Enable** the BRAT plugin
+**Then, add Journalit:**
+1. Go to Settings → BRAT
+2. Click "Add Beta Plugin"  
+3. Paste this: `Cursivez/journalit`
+4. Choose "Latest version"
+5. Click "Add Plugin"
 
-### Step 2: Add Journalit via BRAT
+**Finally, turn it on:**
+1. Back to Settings → Community Plugins
+2. Find "Journalit" and toggle it on
+3. You'll see the Journalit icon appear in your ribbon
 
-1. Go to **Settings** → **BRAT**
-2. Click **"Add Beta Plugin"**
-3. Enter the repository URL: `Cursivez/journalit`
-4. Select **"Latest version"** 
-5. Click **"Add Plugin"**
-
-### Step 3: Enable Journalit
-
-1. Go to **Settings** → **Community Plugins**
-2. Find **"Journalit"** in the list
-3. **Enable** the plugin by toggling it on
+That's it. Takes about 2 minutes total.
 
 ## Method 2: Manual Installation
 
@@ -82,13 +81,16 @@ For the best experience with Journalit, configure these Obsidian settings:
 2. Click the icon to open the onboarding wizard
 3. Follow the guided setup to configure your first trading account
 
-## Verification
+## Make sure it worked
 
-To verify your installation:
+You'll know Journalit installed correctly when:
+- The Journalit icon appears in your left sidebar ribbon
+- Settings → Journalit opens the plugin settings  
+- Clicking the ribbon icon opens the onboarding wizard
 
-1. Check that the **Journalit ribbon icon** appears in your left sidebar
-2. Go to **Settings** → **Journalit** to access plugin settings
-3. Try creating a test trade note to ensure everything works
+**Don't see the icon?** Check that the plugin is enabled in Settings → Community Plugins.
+
+**Can't find the settings?** Restart Obsidian and try again.
 
 ## Troubleshooting Installation
 

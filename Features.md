@@ -1,157 +1,77 @@
-# Features Overview
+# What Journalit Actually Does
 
-Journalit is a comprehensive trading journal plugin that transforms your Obsidian vault into a professional trading analytics platform.
+Here's what you need to know: Journalit turns your Obsidian vault into a serious trading journal that actually helps you improve. Not just another spreadsheet with fancy charts - this is built by traders who got tired of cobbling together different tools that never quite worked right.
 
-## Core Features
+## Start With Trade Logging, Not Analytics
 
-### [Trade Logging](Features:-Trade-Logging)
-- **Quick Trade Entry** - Fast, intuitive trade logging forms
-- **Detailed Analysis** - Psychology tracking and trade notes
-- **Visual Documentation** - Screenshot and chart attachments
-- **Custom Fields** - Personalize data collection for your trading style
-- **Batch Import** - Import trades from CSV or MT5
+Most people jump straight to the pretty charts. That's backwards. You need data first, insights second.
 
-### [Analytics & Reports](Features:-Analytics)
-- **Performance Metrics** - Win rate, profit factor, Sharpe ratio
-- **Interactive Charts** - P&L curves, drawdown analysis, performance calendars
-- **Strategy Analysis** - Setup performance comparison and optimization
-- **Risk Management** - VaR, maximum drawdown, position sizing analysis
-- **Custom Reports** - Generate professional trading reports
+**[Trade Logging](Features:-Trade-Logging)** is where you'll spend most of your time. The form is fast - designed for traders who need to log 20+ trades per day without slowing down. But it's also deep enough to capture your psychology, screenshots, and all the context you'll need later when you're trying to figure out why that setup stopped working.
 
-### [Account Management](Features:-Account-Management)
-- **Multiple Accounts** - Track live, demo, and paper trading accounts
-- **Portfolio Analytics** - Combined performance across all accounts
-- **Balance Tracking** - Real-time balance and equity monitoring
-- **Transaction History** - Detailed account transaction logs
-- **Currency Support** - Multi-currency account management
+You can log trades manually (recommended for beginners), import from CSV files, or if you're running MetaTrader 5, we'll sync everything automatically. The key is building the habit first, then optimizing the workflow.
 
-### [Backend Sync](Features:-Backend-Sync)
-- **Cloud Backup** - Encrypted backup of your trading data
-- **Multi-Device Sync** - Access your journal from anywhere
-- **MetaTrader Integration** - Automatic trade sync from MT5
-- **Real-time Updates** - Live position and balance updates
-- **Data Recovery** - Restore data from cloud backups
+**Why this exists:** Because Excel sucks for trade logging, and every other tool either oversimplifies or overcomplicate things. You need something that captures both the numbers AND the story behind each trade.
 
-## Advanced Features
+## Analytics That Actually Matter
 
-### [Custom Fields](Features:-Custom-Fields)
-- **Flexible Data Model** - Add fields specific to your trading style
-- **Field Types** - Text, numbers, dropdowns, checkboxes, dates
-- **Conditional Logic** - Show/hide fields based on other inputs
-- **Validation Rules** - Ensure data quality and consistency
-- **Import/Export** - Share custom field configurations
+**[Analytics & Reports](Features:-Analytics)** - This is where things get interesting. Win rate is nice to know, but profit factor and Sharpe ratio actually tell you if your strategy works. The P&L curves show you when you're in a drawdown (so you can size down) versus when you're running hot (so you can size up).
 
-### [Performance Tracking](Features:-Performance-Tracking)
-- **Goal Setting** - Define and track trading objectives
-- **Benchmarking** - Compare against market indices and peers
-- **Risk Metrics** - Advanced risk analytics and reporting
-- **Behavioral Analysis** - Psychology and discipline tracking
-- **Progress Monitoring** - Visual goal achievement tracking
+The strategy analysis breaks down performance by your setups. If your "breakout" trades are losing money but your "pullback" trades are printing, you need to know that. The system tracks this automatically once you start tagging your trades properly.
 
-### [Data Export](Features:-Data-Export)
-- **Multiple Formats** - CSV, JSON, PDF report generation
-- **Custom Reports** - Build personalized analytics reports  
-- **Tax Reporting** - Export data for tax preparation
-- **Integration APIs** - Connect with external tools
-- **Backup & Migration** - Complete data portability
+**Who this is for:** Traders who've been at this long enough to know that "gut feeling" isn't a strategy. If you're still figuring out basic entry/exit rules, focus on logging trades first.
 
-## Customization Features
+## Account Management for Serious Traders
 
-### [Settings Configuration](Features:-Settings)
-- **Display Preferences** - Customize interface appearance
-- **Default Values** - Set default form values and calculations
-- **Notification Settings** - Configure alerts and reminders
-- **Privacy Controls** - Manage data sharing and sync preferences
-- **Backup Settings** - Configure automatic backup preferences
+**[Account Management](Features:-Account-Management)** handles the messy reality of trading multiple accounts. Live account for your proven strategies, demo account for testing new ideas, maybe a small account for high-risk plays. The portfolio analytics combine everything so you see your true overall performance.
 
-### [Templates](Features:-Templates)
-- **Trade Templates** - Pre-configured trade entry forms
-- **Strategy Templates** - Setup-specific data collection
-- **Report Templates** - Standardized performance reports
-- **Review Templates** - Daily/weekly/monthly review formats
-- **Custom Templates** - Create your own template library
+The balance tracking is real-time if you're synced with MetaTrader, which means you can spot problems (like margin calls) before they become disasters.
 
-### [Styling & Themes](Features:-Styling)
-- **Built-in Themes** - Professional light and dark themes
-- **Custom Styling** - CSS customization for advanced users
-- **Widget Layouts** - Drag-and-drop dashboard customization
-- **Chart Themes** - Customize chart colors and styles
-- **Mobile Optimization** - Responsive design for all devices
+**Start with one account.** Add more only when you have a reason, not because you can.
 
-## Integration Features
+## Backend Sync (The Technical Stuff That Just Works)
 
-### Platform Integrations
-- **MetaTrader 5** - Direct trade sync via FTP
-- **TradingView** - Chart export and analysis integration
-- **Broker APIs** - Direct connection to supported brokers
-- **External Tools** - CSV import/export for any platform
+**[Backend Sync](Features:-Backend-Sync)** is cloud backup done right. Your data is encrypted, synced across devices, and backed up automatically. The MetaTrader integration means trades appear in your journal without you doing anything.
 
-### Obsidian Integration
-- **Native Plugin** - Full integration with Obsidian ecosystem
-- **Markdown Support** - Rich text formatting in trade notes
-- **Backlinks** - Connect trades to your broader note system
-- **Search Integration** - Find trades within Obsidian search
-- **Mobile Sync** - Works with Obsidian mobile apps
+The real benefit isn't the backup - it's being able to check your journal on your phone between meetings, or pull up your performance dashboard on any computer.
 
-## Use Case Examples
+**Who needs this:** Anyone trading with real money. If you're just paper trading, local storage is fine.
 
-### Day Traders
-- **Fast Entry** - Quick trade logging with keyboard shortcuts
-- **Intraday Analytics** - Real-time performance tracking
-- **Session Analysis** - Performance by market session
-- **Psychology Tracking** - Emotional state monitoring
+## Advanced Features (When You're Ready)
 
-### Swing Traders  
-- **Detailed Analysis** - Comprehensive trade documentation
-- **Long-term Tracking** - Multi-week position monitoring
-- **Portfolio Management** - Multi-asset performance analysis
-- **Setup Optimization** - Strategy refinement and testing
+**[Custom Fields](Features:-Custom-Fields)** - Every trader tracks something different. Scalpers care about execution speed, swing traders care about fundamental catalysts, options traders need Greeks. Add whatever fields matter to YOUR trading, with dropdown menus and validation rules so your data stays clean.
 
-### Options Traders
-- **Greeks Tracking** - Delta, gamma, theta, vega monitoring
-- **Expiration Management** - Time-based position tracking
-- **Strategy Analysis** - Complex strategy performance
-- **Volatility Analysis** - IV impact on trade outcomes
+**[Performance Tracking](Features:-Performance-Tracking)** goes beyond basic P&L. Set realistic goals (5% per month, not 50%), track your progress, and compare against benchmarks. The behavioral analysis tracks patterns in your psychology that correlate with performance.
 
-### Portfolio Managers
-- **Multi-Account** - Manage multiple client accounts
-- **Benchmark Comparison** - Performance vs indices
-- **Risk Management** - Portfolio-level risk analytics
-- **Client Reporting** - Professional performance reports
+**[Data Export](Features:-Data-Export)** is crucial for tax season and portfolio reporting. Export to CSV for your accountant, generate PDF reports for investors, or use the APIs to connect with other tools in your trading stack.
 
-## Beta Features
+## Real Trader Use Cases
 
-### Experimental Features
-- **AI-Powered Insights** - Machine learning trade analysis
-- **Social Trading** - Anonymous community comparisons
-- **Advanced Backtesting** - Strategy validation tools
-- **Risk Scenario Analysis** - Stress testing and modeling
+**Day Traders:** You need speed above all else. Use keyboard shortcuts to log trades in under 10 seconds. The session analysis shows which market hours work best for your strategies. Psychology tracking helps identify when you're tilting (and should stop trading).
 
-### Coming Soon
-- **Mobile App** - Dedicated mobile trading journal
-- **Broker Integrations** - Direct API connections
-- **Advanced Charting** - Built-in technical analysis tools
-- **Team Features** - Collaborative trading analysis
+**Swing Traders:** You have time for detailed analysis, so use it. Log comprehensive trade notes, upload chart screenshots, track how fundamental events affect your positions. The multi-week position monitoring keeps you aware of time decay and opportunity cost.
 
-## Beta Tester Benefits
+**Options Traders:** Greeks tracking is built-in, with expiration calendars and volatility analysis. The strategy analyzer handles complex multi-leg positions properly (unlike most tools that just show P&L without context).
 
-As a beta tester, you get access to:
-- **All Features** - Complete feature set during beta
-- **Early Access** - New features before public release
-- **Direct Feedback** - Influence product development
-- **Personal Support** - One-on-one setup assistance
-- **50% Discount** - Lifetime discount when we launch
+**Portfolio Managers:** Multi-account support with client-level reporting. Risk analytics at the portfolio level, not just individual positions. Professional-looking reports you can actually send to clients.
 
----
+## What's Coming (Beta Features)
 
-## Getting Started
+I'm working on AI-powered insights that identify patterns in your trading you might miss. Anonymous community comparisons so you can see how your performance stacks up. Advanced backtesting that works with your actual trade data, not hypothetical scenarios.
 
-Ready to explore these features?
+The mobile app is coming because sometimes you need to check positions or log a quick trade when you're away from your computer. More broker integrations are in progress - if there's demand for your broker, let me know.
 
-1. **[Install Journalit](Installation)** - Get the plugin installed
-2. **[Quick Start](Quick-Start)** - Set up your first account
-3. **[Authentication](Authentication)** - Connect to advanced features
-4. **[Trade Logging](Features:-Trade-Logging)** - Start logging your trades
-5. **[Dashboard](Dashboard)** - Explore your analytics
+**Beta tester benefits:** You get everything for free during beta, plus early access to new features, direct input on development priorities, one-on-one setup help, and 50% off when we launch publicly.
+
+## Your Next Steps
+
+Don't overthink this. Here's exactly what to do:
+
+1. **[Install the plugin](Installation)** - Takes 5 minutes
+2. **[Set up your first account](Quick-Start)** - Another 5 minutes
+3. **[Connect to backend services](Authentication)** - Optional but recommended
+4. **[Log 10 trades](Features:-Trade-Logging)** - Build the habit first
+5. **[Check your dashboard](Dashboard)** - See what the data tells you
+
+**Start logging trades today, not tomorrow.** The best trading journal is the one you actually use consistently.
 
 **Need help?** Join our [Discord community](https://discord.gg/AkSw3D9h8b) for support and tips from experienced traders!

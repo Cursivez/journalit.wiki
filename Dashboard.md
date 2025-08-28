@@ -1,308 +1,282 @@
-# Dashboard Overview
+# Your Trading Dashboard - Finally, Numbers That Actually Help
 
-The Journalit dashboard is your command center for trading analytics. Get real-time insights into your performance, identify patterns, and track your progress toward trading goals.
+Here's the thing about trading dashboards - most of them just throw a bunch of charts at you without actually helping you get better. The Journalit dashboard is different. It's built to answer the questions you're actually asking: "Am I getting better?" and "What's working?"
 
-## Dashboard Components
+## What You'll See (And Why It Matters)
 
-### Performance Overview
-- **Account Balance** - Real-time P&L tracking
-- **Daily/Weekly/Monthly Returns** - Performance over different timeframes
-- **Win Rate** - Success percentage with trend indicators
-- **Profit Factor** - Relationship between winners and losers
-- **Maximum Drawdown** - Risk assessment metrics
+### The Stuff You Check Every Day
+Your **Account Balance** updates in real-time because you need to know where you stand right now, not where you were an hour ago. Same goes for your **Daily/Weekly/Monthly Returns** - instead of trying to calculate this in your head, you get clean numbers that show if you're trending up or down.
 
-### Trading Analytics
-- **Setup Performance** - Which strategies work best
-- **Time-based Analysis** - Best trading hours/days
-- **Asset Class Breakdown** - Performance by market type
-- **Psychology Tracking** - Emotional state correlation with performance
+Your **Win Rate** isn't just a percentage - it shows you the trend. Are you getting better or worse over time? That's what actually matters.
 
-### Interactive Charts
-- **P&L Curve** - Visual performance timeline
-- **Drawdown Chart** - Risk visualization
-- **Monthly Performance Calendar** - Heat map of daily results
-- **Setup Performance Comparison** - Strategy effectiveness
+**Profit Factor** tells you if your winners are big enough to cover your losers. If this number is below 1, you're bleeding money. If it's above 2, you're crushing it.
 
----
+**Maximum Drawdown** shows you the worst-case scenario you've actually lived through. This isn't theoretical - it's your real pain tolerance, measured in dollars.
 
-## Customizable Widgets
+### The Analytics That Actually Change Your Trading
+Don't worry about tracking every possible metric. Focus on these four:
 
-### Available Widgets
+**Setup Performance** shows you which of your strategies actually make money. Stop trading the ones that don't work.
 
-| Widget | Purpose | Customizable |
-|--------|---------|--------------|
-| **Account Summary** | Balance and basic stats | ✅ Color themes |
-| **Performance Chart** | P&L over time | ✅ Timeframes, chart type |
-| **Trade Statistics** | Win rate, profit factor | ✅ Metrics displayed |
-| **Recent Trades** | Latest trading activity | ✅ Number of trades shown |
-| **Monthly Calendar** | Daily performance heatmap | ✅ Color scheme |
-| **Setup Analysis** | Strategy performance | ✅ Setup types |
-| **Risk Metrics** | Drawdown and risk stats | ✅ Risk parameters |
-| **Goal Tracker** | Progress toward targets | ✅ Goals and timeframes |
+**Time-based Analysis** reveals when you trade best. Maybe you're sharp in the morning but sloppy after lunch. The data doesn't lie.
 
-### Widget Configuration
+**Asset Class Breakdown** tells you if you should stick to forex or branch out. Some traders are forex wizards but can't trade indices to save their lives.
 
-**Drag & Drop Layout**
-- Rearrange widgets by dragging
-- Resize widgets by dragging corners
-- Add/remove widgets from settings panel
+**Psychology Tracking** connects your emotional state to your results. When you mark yourself as "confident" vs "anxious," you'll see patterns in your P&L that might surprise you.
 
-**Customization Options**
-```
-Widget Settings → Appearance
-- Color scheme (light/dark/custom)
-- Data timeframe (1D, 1W, 1M, 3M, 1Y, All)
-- Chart types (line, bar, candlestick)
-- Metric selection (choose displayed stats)
-```
+### Charts That Actually Help You Decide
+Your **P&L Curve** should trend up and to the right. If it's flat or going down, something needs to change.
+
+The **Drawdown Chart** shows you how deep your worst losing streaks go. This helps you size your positions properly.
+
+**Monthly Performance Calendar** is like a heat map of your trading life. Green days cluster around certain patterns, red days around others.
+
+**Setup Performance Comparison** settles arguments about which strategy works best. The numbers don't care about your opinions.
 
 ---
 
-## Analytics Features
+## Make It Yours - Widget Setup
 
-### Performance Metrics
+Here's what you can put on your dashboard and why you'd want to:
 
-**Core Statistics**
-- Total Return %
-- Sharpe Ratio
-- Maximum Drawdown %
-- Win Rate %
-- Profit Factor
-- Average Win/Loss
-- Expectancy
+**Account Summary** - Your basic numbers at a glance. Change the colors if you want, but green for profit and red for loss is pretty universal for a reason.
 
-**Advanced Analytics**
-- Risk-Adjusted Returns
-- Calmar Ratio
-- Sortino Ratio
-- Value at Risk (VaR)
-- Consecutive Win/Loss Streaks
-- Monthly/Weekly Seasonality
+**Performance Chart** - This is your trading heartbeat. You can switch between timeframes (daily, weekly, monthly) and chart types. Stick with line charts unless you have a good reason not to.
 
-### Filtering & Analysis
+**Trade Statistics** - Win rate, profit factor, all that good stuff. You can pick which metrics to show, but don't overwhelm yourself with 20 different numbers.
 
-**Date Range Filtering**
-```
-Custom Date Range: Last 30 days, Last quarter, YTD, All time
-Quick Filters: Today, This week, This month, Last month
-```
+**Recent Trades** - Your last few trades, so you can spot patterns quickly. Set it to show however many you want, but 10-15 is usually the sweet spot.
 
-**Trade Filtering**
-```
-By Symbol: EURUSD, GBPUSD, XAUUSD, etc.
-By Setup: Breakout, Mean reversion, Trend following
-By Outcome: Winners, Losers, Break-even
-By Size: Small, Medium, Large positions
-```
+**Monthly Calendar** - That heat map I mentioned. Green days, red days, all laid out like a calendar. Great for spotting seasonal patterns.
 
-**Account Filtering**
-```
-Single Account View: Focus on one trading account
-Portfolio View: Combined view across all accounts
-Comparison View: Side-by-side account comparison
-```
+**Setup Analysis** - Which of your strategies are actually making money. This one's crucial - don't ignore it.
+
+**Risk Metrics** - Drawdown stats and risk management numbers. Not sexy, but essential.
+
+**Goal Tracker** - Progress toward whatever targets you've set. More on this later.
+
+### Setting Up Your Layout
+
+You can drag widgets around like you're rearranging furniture. Grab them, move them, resize them by dragging the corners. It's pretty intuitive.
+
+Here's the thing though - don't go crazy with customization right away. Start with the default setup, use it for a few weeks, then move stuff around when you know what you actually look at.
+
+**Quick Setup Tips:**
+- Put your most-checked widgets at the top
+- Use the 1-month timeframe for most charts (gives you recent context without too much noise)
+- Dark mode is easier on your eyes during long trading sessions
+- If a widget doesn't change how you trade, you probably don't need it
 
 ---
 
-## Visual Customization
+## The Numbers That Actually Matter
 
-### Themes & Appearance
+### Start With These 3 Metrics
+Instead of trying to track everything, focus on these first:
 
-**Built-in Themes**
-- **Professional Dark** - Dark theme optimized for trading
-- **Clean Light** - Minimalist light theme
-- **High Contrast** - Accessibility-focused theme
-- **Custom** - Create your own color scheme
+**Total Return %** - Are you making money? This is the bottom line.
+**Maximum Drawdown %** - How bad did your worst losing streak get? This tells you if your risk management is working.
+**Win Rate %** - What percentage of your trades are winners? Combined with profit factor, this shows if your strategy is sound.
 
-**Chart Customization**
-```
-Colors: Profit (green), Loss (red), Break-even (gray)
-Chart Types: Line, Area, Bar, Candlestick
-Grid Lines: Major, Minor, None
-Animations: Smooth, Fast, None
-```
+Once you've got those dialed in, you can look at:
 
-### Layout Options
+**Profit Factor** - If this is below 1, you're losing money. If it's above 2, you're doing great.
+**Average Win/Loss** - Are your winners big enough to cover multiple losers?
+**Expectancy** - On average, how much do you make per trade? This should be positive and growing.
 
-**Preset Layouts**
-- **Comprehensive** - All widgets visible
-- **Minimal** - Essential metrics only
-- **Analytics Focus** - Charts and deep metrics
-- **Quick Glance** - High-level overview
+### The Advanced Stuff (When You're Ready)
+Don't worry about these until you've mastered the basics:
 
-**Custom Layouts**
-- Save your preferred widget arrangements
-- Create layouts for different trading styles
-- Switch between layouts quickly
+**Sharpe Ratio** - Risk-adjusted returns. Higher is better.
+**Calmar Ratio** - Return divided by maximum drawdown. Shows you return per unit of risk.
+**Sortino Ratio** - Like Sharpe, but only counts bad volatility against you.
 
----
+The system tracks **Consecutive Win/Loss Streaks** and **Monthly/Weekly Seasonality** automatically. These patterns will surprise you - maybe you're terrible at trading on Fridays, or maybe you crush it in January but struggle in August.
 
-## Real-Time Updates
+### Slice and Dice Your Data
 
-### Live Data Sync
+You can filter everything by:
 
-**Update Frequency**
-- Trade data updates immediately upon entry
-- Charts refresh every 30 seconds
-- Account balances update in real-time (with MT5 sync)
-- Performance metrics recalculate automatically
+**Time Periods** - Last 30 days is usually the most useful. Last quarter shows longer trends. All time gives you the big picture, but recent performance matters more.
 
-**Sync Status Indicators**
-- **Green** - Data is current and synced
-- **Yellow** - Sync in progress
-- **Red** - Connection issue or outdated data
+**Specific Symbols** - Maybe you're a EUR/USD wizard but can't trade gold to save your life. The data will tell you.
 
-### Performance Optimization
+**Your Setups** - Breakouts, trend following, whatever you call your strategies. Find out which ones actually work.
 
-**Data Caching**
-- Dashboard caches frequently accessed data
-- Charts pre-calculate common timeframes
-- Background updates don't interrupt user experience
+**Trade Outcomes** - Look at just your winners, just your losers, or just break-even trades. Each tells a different story.
 
-**Responsive Design**
-- Adapts to different screen sizes
-- Mobile-friendly layout options
-- Touch-friendly controls
+**Position Size** - Are your big trades more or less successful than your small ones?
+
+If you trade multiple accounts, you can look at each one separately or combine them. The comparison view is brutal but honest - it'll show you which account you manage better.
 
 ---
 
-## Goal Tracking
+## Make It Look How You Want
 
-### Setting Trading Goals
+### Themes That Don't Hurt Your Eyes
+You've got four options:
 
-**Types of Goals**
-- **Profit Targets** - Monthly/yearly return goals
-- **Risk Limits** - Maximum drawdown thresholds
-- **Consistency Goals** - Win rate or profit factor targets
-- **Behavioral Goals** - Psychology and discipline metrics
+**Professional Dark** - This is what most traders use. Dark background, easy on the eyes during long sessions. Green and red pop nicely against the dark theme.
 
-**Goal Configuration**
-```
-Goal Type: Monthly Profit Target
-Target: 5% return
-Timeframe: Current month
-Warning Level: When below 2.5%
-Alert Level: When below 1%
-```
+**Clean Light** - If you prefer light themes or trade in a bright room. Clean, minimal, gets out of your way.
 
-### Progress Tracking
+**High Contrast** - If you have vision issues or just want maximum readability. Everything pops.
 
-**Visual Indicators**
-- Progress bars for each goal
-- Color-coded status (on track, warning, critical)
-- Historical goal achievement rates
-- Trend analysis for goal progression
+**Custom** - Build your own color scheme. Pro tip: test it with real data before committing. What looks good empty might be terrible with actual numbers.
 
-**Notifications**
-- Goal achievement celebrations
-- Warning alerts when off-track
-- Periodic progress reports
-- End-of-period summaries
+### Chart Settings That Actually Matter
+Stick with **green for profit, red for loss**. I know it's not creative, but your brain is already wired for this. Don't fight it.
 
----
+**Line charts** work best for most things. Area charts can look nice but sometimes hide important details. Candlestick charts are great for price action but overkill for P&L curves.
 
-## Dashboard Settings
+**Grid lines** help you read values quickly. Turn them off if they're distracting, but most people find them useful.
 
-### General Settings
+**Animations** look cool but can be distracting when you're trying to make quick decisions. Turn them off if you value speed over style.
 
-```
-Settings → Journalit → Dashboard
-- Default timeframe: Last 30 days
-- Auto-refresh interval: 30 seconds
-- Animation speed: Normal
-- Decimal precision: 2
-- Currency format: $1,234.56
-```
+### Layout Presets (Or Make Your Own)
 
-### Widget Management
+**Comprehensive** shows everything. Good when you're learning what matters to you.
 
-**Add/Remove Widgets**
-1. Click gear icon in dashboard header
-2. Select widgets to show/hide
-3. Configure widget-specific settings
-4. Save layout preferences
+**Minimal** strips it down to the essentials. Use this once you know what you actually look at.
 
-**Widget Settings**
-- Individual widget configurations
-- Data source selection (account filtering)
-- Display preferences (colors, formats)
-- Update frequencies
+**Analytics Focus** is heavy on charts and deep metrics. Great for reviewing performance and finding patterns.
 
-### Data Preferences
+**Quick Glance** gives you the high-level overview. Perfect for checking in without getting lost in details.
 
-**Calculation Methods**
-- P&L calculation: Realized vs. Unrealized
-- Returns calculation: Simple vs. Compound
-- Risk metrics: Standard vs. Modified
-- Time zones: Local vs. Market time
+You can save your own layouts too. Create one for daily check-ins, another for deep analysis, maybe a third for showing off to other traders. Switch between them with one click.
 
 ---
 
-## Dashboard Troubleshooting
+## Your Data Stays Fresh (Without Being Annoying)
 
-### Common Issues
+### How Live Updates Work
+When you log a trade, your dashboard updates immediately. No waiting, no refreshing, no wondering if your data is current.
 
-**Dashboard Won't Load**
-- Check plugin is enabled and updated
-- Verify you have at least one trade logged
-- Clear browser cache and restart Obsidian
-- Check console for JavaScript errors
+Charts refresh every 30 seconds, which is fast enough to feel live without being distracting. If you're connected to MT5, your account balance updates in real-time as positions change.
 
-**Charts Not Updating**
-- Verify account is properly configured
-- Check date range filters
-- Force refresh (Ctrl/Cmd + F5)
-- Confirm trades have valid timestamps
+Performance metrics recalculate automatically whenever new data comes in. Your win rate, profit factor, all of it adjusts instantly.
 
-**Missing Data**
-- Ensure trades are properly saved
-- Check account selection filters
-- Verify date range includes your trades
-- Try resetting widget configurations
+### When Something Goes Wrong
+There's a little indicator in the corner that tells you what's up:
 
-**Performance Issues**
-- Reduce number of visible widgets
-- Limit chart data range
-- Disable animations
-- Close other resource-heavy plugins
+**Green dot** - Everything's working. Your data is current.
+**Yellow dot** - Sync is happening. Usually lasts a few seconds.
+**Red dot** - Something's broken. Check your connection or try refreshing.
 
-### Advanced Troubleshooting
+### The Technical Stuff (That Just Works)
+The dashboard caches data so common views load instantly. Charts pre-calculate for different timeframes so switching from daily to weekly is immediate.
 
-**Reset Dashboard**
-```
-Settings → Journalit → Dashboard → Advanced → Reset to Defaults
-```
+Updates happen in the background, so you won't see loading spinners every 30 seconds. The dashboard respects that you're trying to work, not watch progress bars.
 
-**Clear Cache**
-```
-Settings → Journalit → Dashboard → Advanced → Clear Cache
-```
-
-**Export Configuration**
-```
-Settings → Journalit → Dashboard → Advanced → Export Settings
-```
+Everything adapts to your screen size. Laptop, tablet, phone - it all works. Touch-friendly controls on mobile mean you're not squinting and tapping tiny buttons.
 
 ---
 
-## Mobile Experience
+## Set Goals That Actually Help
 
-### Mobile-Optimized Layout
+### The Goals Worth Setting
+Here's the thing about trading goals - most people set the wrong ones. They focus on profit targets and ignore everything else. Don't do that.
 
-- **Responsive widgets** adapt to screen size
-- **Touch-friendly controls** for better mobile interaction
-- **Simplified navigation** on smaller screens
-- **Swipe gestures** for chart navigation
+**Profit Targets** are fine, but be realistic. 5% per month might sound modest, but that's 80% per year. Warren Buffett averages 20%.
 
-### Mobile-Specific Features
+**Risk Limits** are more important than profit targets. Set a maximum drawdown threshold and stick to it. If you hit -10% for the month, stop trading until next month. This one rule will save more accounts than any profit target.
 
-- **Quick stats** - Essential metrics at a glance
-- **Simplified charts** - Optimized for small screens
-- **Gesture controls** - Pinch to zoom, swipe to navigate
-- **Voice notes** - Add trade psychology via voice
+**Consistency Goals** matter more than big wins. Target a specific win rate or profit factor. Consistent small wins beat occasional large wins with lots of losses in between.
+
+**Behavioral Goals** are where the real improvement happens. "I will not revenge trade after a loss" or "I will risk exactly 2% per trade, no more." These goals change how you trade, not just what you achieve.
+
+### How Goal Tracking Works
+You set your goal, timeframe, and warning levels. The system tracks your progress with progress bars that change color:
+
+**Green** - You're on track or ahead
+**Yellow** - You're behind but can still catch up  
+**Red** - You're way behind or hit a limit
+
+When you achieve a goal, you get a little celebration. When you're falling behind, you get a warning. At the end of each period, you get a summary of how you did.
+
+The system also tracks your historical goal achievement rate. If you're only hitting 30% of your goals, maybe they're too aggressive. If you're hitting 100%, maybe they're too easy.
 
 ---
 
-**Master your trading performance with the Journalit dashboard!** 
+## Settings That Actually Matter
 
-Next: Explore [Trade Logging](Trade-Logging) to learn how to record your trades effectively.
+### The Basics You Should Set Once
+Go to **Settings → Journalit → Dashboard** and set these:
+
+**Default timeframe** to "Last 30 days" - gives you recent context without too much noise
+**Auto-refresh** to 30 seconds - fast enough to feel current, slow enough not to be distracting  
+**Decimal precision** to 2 - you don't need to see $1,234.5678, just $1,234.57
+**Currency format** to whatever makes sense for your region
+
+Don't mess with animation speed unless it bothers you. "Normal" works fine.
+
+### Adding and Removing Widgets
+Click the gear icon in the dashboard header. You'll see checkboxes for every widget. Check what you want, uncheck what you don't. Each widget has its own settings for colors, data sources, and display preferences.
+
+**Pro tip:** Start with everything enabled, use the dashboard for a few weeks, then remove the widgets you never look at. You'll be surprised how many you don't actually need.
+
+### The Technical Choices That Matter
+**P&L calculation** - Use "Realized" if you want to see only closed trades. Use "Unrealized" if you want to include open positions. Most traders prefer realized for historical analysis.
+
+**Returns calculation** - Compound returns show the true growth of your account. Simple returns are easier to understand but less accurate over time. Use compound.
+
+**Risk metrics** - Standard calculations work for most traders. Modified calculations adjust for skewness and kurtosis, but unless you're a quant, stick with standard.
+
+**Time zones** - Use market time if you trade specific sessions (London, New York, etc.). Use local time if you just want to know when you traded.
+
+---
+
+## When Things Go Wrong (And How to Fix Them)
+
+### The Most Common Problems
+
+**Dashboard Won't Load**  
+First, check that the plugin is enabled and updated. If you're getting a blank screen, you probably don't have any trades logged yet - the dashboard needs data to show you anything.
+
+Still broken? Clear your browser cache (if you're using Obsidian's web view) and restart Obsidian. Check the console for JavaScript errors - sometimes other plugins cause conflicts.
+
+**Charts Are Stuck**  
+Your account might not be configured properly, or your date range filters are too narrow. Try expanding the date range first.
+
+Force refresh with Ctrl/Cmd + F5. Make sure your trades have valid timestamps - the system can't chart trades with missing or malformed dates.
+
+**Data Is Missing**  
+Double-check that your trades are actually saved. Look at your account selection filters - you might be filtering out the data you're looking for.
+
+Make sure your date range includes the trades you're expecting to see. When in doubt, try "All time" as your date range.
+
+**Everything Is Slow**  
+Too many widgets will bog things down. Hide the ones you don't use. Limit your chart data range to the last few months instead of all-time. Turn off animations if they're enabled.
+
+Close other resource-heavy Obsidian plugins while you're using the dashboard.
+
+### The Nuclear Options
+If nothing else works, try these in order:
+
+**Clear Cache** - Go to Settings → Journalit → Dashboard → Advanced → Clear Cache. This forces the dashboard to reload all data.
+
+**Reset Dashboard** - Settings → Journalit → Dashboard → Advanced → Reset to Defaults. This will lose your custom layout but should fix most issues.
+
+**Export Configuration First** - Before resetting, export your settings so you can restore your layout later if needed.
+
+---
+
+## Using the Dashboard on Your Phone
+
+### It Actually Works on Mobile
+The dashboard adapts to your phone screen automatically. Widgets stack vertically, touch controls are bigger, and navigation is simplified so you're not squinting and tapping tiny buttons.
+
+You can swipe through charts instead of clicking arrows. Pinch to zoom works like you'd expect. Everything feels like a mobile app, not a desktop website crammed onto a small screen.
+
+### What's Different on Mobile
+**Quick stats** show just the essentials - account balance, today's P&L, win rate. The detailed metrics are still there if you want them, but the mobile view prioritizes what you actually check on your phone.
+
+**Simplified charts** cut out the clutter. Fewer data points, bigger text, clear trends. You're not doing deep analysis on your phone anyway - you just want to know if you're up or down.
+
+**Voice notes** let you add trade psychology comments by talking instead of typing. Hit record, say "I was overconfident on that EUR/USD trade," and it gets logged with the trade.
+
+---
+
+**Your dashboard shows you what's working and what isn't. Use it to get better, not just to track numbers.**
+
+Ready to start logging trades? Check out [Trade Logging](Trade-Logging) to learn how to record your trades properly.
