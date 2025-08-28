@@ -128,4 +128,4 @@ Once installed, continue with:
 
 ---
 
-**Installation complete!** 🎉 You're ready to start journaling your trades like a pro.
+**Installation complete!** You're ready to start journaling your trades like a pro.

@@ -2,7 +2,7 @@
 
 Learn how to authenticate with Journalit services to enable cloud sync, advanced analytics, and community features.
 
-## 🔐 Authentication Overview
+## Authentication Overview
 
 Journalit offers two modes of operation:
 
@@ -13,7 +13,7 @@ Journalit offers two modes of operation:
 
 ---
 
-## 🚀 Quick Authentication
+## Quick Authentication
 
 ### Step 1: Start Authentication Process
 
@@ -34,11 +34,11 @@ Journalit offers two modes of operation:
 2. Cloud sync will begin automatically
 3. Access to premium analytics is enabled
 
-**That's it!** You're now connected to Journalit services. 🎉
+**That's it!** You're now connected to Journalit services.
 
 ---
 
-## 🔧 Detailed Authentication Process
+## Detailed Authentication Process
 
 ### Email Verification Flow
 
@@ -67,7 +67,7 @@ Enter your email: trader@example.com
 
 ---
 
-## ☁️ What Authentication Enables
+## What Authentication Enables
 
 ### Cloud Sync & Backup
 - **Automatic backup** of your trading data
@@ -95,7 +95,7 @@ Enter your email: trader@example.com
 
 ---
 
-## 🔒 Security & Privacy
+## Security & Privacy
 
 ### Data Protection
 - **End-to-end encryption** for all synced data
@@ -128,7 +128,7 @@ Enter your email: trader@example.com
 
 ---
 
-## 🛠️ Authentication Management
+## Authentication Management
 
 ### View Authentication Status
 
@@ -155,7 +155,7 @@ To update your registered email:
 
 ---
 
-## 🔧 Troubleshooting Authentication
+## Troubleshooting Authentication
 
 ### Common Issues
 
@@ -201,7 +201,7 @@ Settings → Journalit → Authentication → Advanced → Refresh Token
 
 ---
 
-## 🆘 Getting Help
+## Getting Help
 
 ### Authentication Support
 
@@ -223,7 +223,7 @@ Settings → Journalit → Authentication → Advanced → Refresh Token
 
 ---
 
-## 🎯 Beta Tester Benefits
+## Beta Tester Benefits
 
 As an authenticated beta tester, you get:
 
@@ -236,7 +236,7 @@ As an authenticated beta tester, you get:
 
 ---
 
-## ⚙️ Authentication Settings Reference
+## Authentication Settings Reference
 
 ### Available Options
 
@@ -257,4 +257,4 @@ As an authenticated beta tester, you get:
 
 ---
 
-**Ready to connect?** Follow the quick authentication steps above and unlock the full power of Journalit! 🚀
+**Ready to connect?** Follow the quick authentication steps above and unlock the full power of Journalit!

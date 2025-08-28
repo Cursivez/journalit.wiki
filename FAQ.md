@@ -2,7 +2,7 @@
 
 Get quick answers to the most common questions about Journalit.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Q: Is Journalit free?
 **A:** Journalit is currently in beta testing. Beta testers get free access during testing and a 50% lifetime discount when we launch. We're accepting 100 beta testers.
@@ -20,7 +20,7 @@ Get quick answers to the most common questions about Journalit.
 
 ---
 
-## 💾 Data & Privacy
+## Data & Privacy
 
 ### Q: Where is my trading data stored?
 **A:** Your primary data is always stored locally in your Obsidian vault. If you enable cloud sync, an encrypted backup is stored in our secure servers.
@@ -40,7 +40,7 @@ Get quick answers to the most common questions about Journalit.
 
 ---
 
-## 🔧 Technical Questions
+## Technical Questions
 
 ### Q: Which version of Obsidian do I need?
 **A:** Journalit requires Obsidian 0.15.0 or later. We recommend using the latest version for the best experience.
@@ -63,7 +63,7 @@ Get quick answers to the most common questions about Journalit.
 
 ---
 
-## 📊 Trading Features
+## Trading Features
 
 ### Q: Which asset classes does Journalit support?
 **A:** Journalit supports all major asset classes:
@@ -93,7 +93,7 @@ We're working on direct API integrations with popular brokers.
 
 ---
 
-## 💰 Pricing & Beta Program
+## Pricing & Beta Program
 
 ### Q: How much will Journalit cost after beta?
 **A:** Final pricing hasn't been announced, but beta testers get 50% off for life. Pricing will be competitive with other professional trading journals ($10-30/month range).
@@ -115,7 +115,7 @@ We're working on direct API integrations with popular brokers.
 
 ---
 
-## 🔗 Integrations
+## Integrations
 
 ### Q: Does Journalit work with TradingView?
 **A:** Not directly, but you can:
@@ -135,7 +135,7 @@ We're working on direct API integrations with popular brokers.
 
 ---
 
-## 🎨 Customization
+## Customization
 
 ### Q: Can I customize the dashboard?
 **A:** Absolutely! You can:
@@ -162,7 +162,7 @@ We're working on direct API integrations with popular brokers.
 
 ---
 
-## 🆘 Troubleshooting
+## Troubleshooting
 
 ### Q: The plugin won't install
 **Common solutions:**
@@ -194,7 +194,7 @@ We're working on direct API integrations with popular brokers.
 
 ---
 
-## 📱 Mobile Usage
+## Mobile Usage
 
 ### Q: Does Journalit work on mobile?
 **A:** Yes! Available on:
@@ -205,16 +205,16 @@ We're working on direct API integrations with popular brokers.
 
 ### Q: Are all features available on mobile?
 **A:** Most features work on mobile:
-- ✅ Trade logging
-- ✅ Dashboard viewing
-- ✅ Analytics charts
-- ✅ Account management
-- ⚠️ Advanced settings (better on desktop)
-- ⚠️ Data import/export (better on desktop)
+- Trade logging
+- Dashboard viewing
+- Analytics charts
+- Account management
+- Advanced settings (better on desktop)
+- Data import/export (better on desktop)
 
 ---
 
-## 🎓 Learning & Support
+## Learning & Support
 
 ### Q: Is there training available?
 **A:** Yes! We provide:
@@ -239,7 +239,7 @@ We're working on direct API integrations with popular brokers.
 
 ---
 
-## 🔄 Migration & Import
+## Migration & Import
 
 ### Q: Can I import from Excel/Google Sheets?
 **A:** Yes! Export your spreadsheet to CSV and use our import tool. We support standard formats and can help with custom mappings.
@@ -260,4 +260,4 @@ We're working on direct API integrations with popular brokers.
 
 ---
 
-**Still have questions?** Join our [Discord community](https://discord.gg/AkSw3D9h8b) where experienced traders and our team provide real-time support! 💬
+**Still have questions?** Join our [Discord community](https://discord.gg/AkSw3D9h8b) where experienced traders and our team provide real-time support!

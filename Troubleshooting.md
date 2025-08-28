@@ -2,7 +2,7 @@
 
 Solve common issues and get back to trading quickly with our comprehensive troubleshooting guide.
 
-## 🚀 Quick Fixes
+## Quick Fixes
 
 ### Plugin Won't Load
 **Try these steps in order:**
@@ -32,7 +32,7 @@ Solve common issues and get back to trading quickly with our comprehensive troub
 
 ---
 
-## 🔧 Installation Issues
+## Installation Issues
 
 ### BRAT Installation Problems
 
@@ -80,7 +80,7 @@ Solution: Re-download files and check permissions
 
 ---
 
-## 📊 Dashboard Problems
+## Dashboard Problems
 
 ### Charts Not Loading
 
@@ -142,7 +142,7 @@ If widgets disappeared:
 
 ---
 
-## 💾 Data Issues
+## Data Issues
 
 ### Trades Not Saving
 
@@ -213,7 +213,7 @@ Data sync issues:
 
 ---
 
-## 🎨 Display Problems
+## Display Problems
 
 ### Styling Issues
 
@@ -262,7 +262,7 @@ Touch interaction problems:
 
 ---
 
-## 🔐 Authentication Problems
+## Authentication Problems
 
 ### Login Issues
 
@@ -313,7 +313,7 @@ Beta tester access:
 
 ---
 
-## 🔄 Import/Export Issues
+## Import/Export Issues
 
 ### CSV Import Problems
 
@@ -360,7 +360,7 @@ Permission errors:
 
 ---
 
-## 🛠️ Advanced Troubleshooting
+## Advanced Troubleshooting
 
 ### Console Debugging
 
@@ -416,7 +416,7 @@ Cloud backups (if sync enabled):
 
 ---
 
-## 🆘 Getting Help
+## Getting Help
 
 ### Before Contacting Support
 
@@ -461,7 +461,7 @@ Cloud backups (if sync enabled):
 
 ---
 
-## 📱 Platform-Specific Issues
+## Platform-Specific Issues
 
 ### Windows Issues
 
@@ -503,4 +503,4 @@ Cloud backups (if sync enabled):
 
 ---
 
-**Still need help?** Join our [Discord community](https://discord.gg/AkSw3D9h8b) where our team and experienced traders provide real-time support! 💬
+**Still need help?** Join our [Discord community](https://discord.gg/AkSw3D9h8b) where our team and experienced traders provide real-time support!

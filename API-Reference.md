@@ -2,7 +2,7 @@
 
 Developer documentation for integrating with Journalit and extending functionality.
 
-## 🔌 Plugin API Overview
+## Plugin API Overview
 
 Journalit provides several APIs for developers to extend functionality and integrate with external tools.
 
@@ -13,7 +13,7 @@ Journalit provides several APIs for developers to extend functionality and integ
 - **Settings API** - Manage plugin configuration
 - **Event API** - React to plugin events and changes
 
-## 📊 Trade Data API
+## Trade Data API
 
 ### Accessing Trade Data
 
@@ -80,7 +80,7 @@ const updatedTrade = await this.plugin.tradeService.updateTrade(
 await this.plugin.tradeService.deleteTrade(tradeId);
 ```
 
-## 💰 Account Management API
+## Account Management API
 
 ### Account Operations
 
@@ -122,7 +122,7 @@ interface Account {
 }
 ```
 
-## 📈 Analytics API
+## Analytics API
 
 ### Performance Calculations
 
@@ -162,7 +162,7 @@ this.plugin.analyticsService.registerMetric({
 });
 ```
 
-## ⚙️ Settings API
+## Settings API
 
 ### Managing Settings
 
@@ -186,7 +186,7 @@ this.plugin.registerSetting({
 });
 ```
 
-## 🔔 Event API
+## Event API
 
 ### Event Listeners
 
@@ -220,7 +220,7 @@ this.plugin.on('custom:event', (data) => {
 });
 ```
 
-## 🔌 External Integrations
+## External Integrations
 
 ### Webhook API
 
@@ -251,7 +251,7 @@ const csvData = await this.plugin.exportService.toCSV({
 await this.plugin.saveFile(csvData, 'custom-export.csv');
 ```
 
-## 🎨 UI Extension API
+## UI Extension API
 
 ### Custom Components
 
@@ -285,7 +285,7 @@ this.plugin.registerTradeField({
 });
 ```
 
-## 📦 Plugin Development
+## Plugin Development
 
 ### Plugin Structure
 
@@ -334,7 +334,7 @@ export default class MyExtension extends Plugin {
 }
 ```
 
-## 🔒 Authentication API
+## Authentication API
 
 ### API Key Management
 
@@ -350,7 +350,7 @@ const apiKey = await this.plugin.authService.generateAPIKey({
 const isValid = await this.plugin.authService.validateAPIKey(apiKey);
 ```
 
-## 📊 Data Export API
+## Data Export API
 
 ### Custom Export Formats
 
@@ -385,7 +385,7 @@ const exportData = await this.plugin.dataService.bulkExport({
 });
 ```
 
-## 🧪 Testing API
+## Testing API
 
 ### Mock Data Generation
 
@@ -401,7 +401,7 @@ const mockTrades = this.plugin.testUtils.generateMockTrades({
 });
 ```
 
-## 📱 Mobile API
+## Mobile API
 
 ### Mobile-Specific Functions
 
@@ -417,7 +417,7 @@ if (isMobile) {
 }
 ```
 
-## 🆘 Error Handling
+## Error Handling
 
 ### API Error Types
 
@@ -455,7 +455,7 @@ try {
 }
 ```
 
-## 📚 Code Examples
+## Code Examples
 
 ### Complete Integration Example
 
@@ -493,7 +493,7 @@ class StrategyAnalyzer {
 }
 ```
 
-## 🔗 Resources
+## Resources
 
 ### Documentation Links
 - **Plugin Development Guide**: In-depth plugin creation tutorial
@@ -509,6 +509,6 @@ class StrategyAnalyzer {
 
 ---
 
-**Ready to build amazing integrations?** 🛠️
+**Ready to build amazing integrations?**
 
 Join our [Discord developer community](https://discord.gg/AkSw3D9h8b) for API support and collaboration!

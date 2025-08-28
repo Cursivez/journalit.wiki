@@ -2,7 +2,7 @@
 
 Master the art of effective trade logging with Journalit's comprehensive trade entry system.
 
-## 🎯 Trade Entry Methods
+## Trade Entry Methods
 
 ### Quick Trade Entry
 The fastest way to log a completed trade:
@@ -36,7 +36,7 @@ Swap/Interest: Overnight fees
 
 ---
 
-## 📝 Trade Notes & Psychology
+## Trade Notes & Psychology
 
 ### Psychology Tracking
 
@@ -74,7 +74,7 @@ Overall: Rate your trading discipline (1-10)
 
 ---
 
-## 📊 Advanced Trade Data
+## Advanced Trade Data
 
 ### Custom Fields
 
@@ -116,7 +116,7 @@ Journalit automatically calculates:
 
 ---
 
-## 🖼️ Visual Documentation
+## Visual Documentation
 
 ### Screenshots & Charts
 
@@ -147,7 +147,7 @@ Journalit automatically calculates:
 
 ---
 
-## ⚡ Quick Entry Templates
+## Quick Entry Templates
 
 ### Pre-configured Templates
 
@@ -189,7 +189,7 @@ Create templates for your specific strategies:
 
 ---
 
-## 🔄 Trade Lifecycle Management
+## Trade Lifecycle Management
 
 ### Trade States
 
@@ -227,7 +227,7 @@ Net Result: +130 pips total
 
 ---
 
-## 📈 Performance Analytics
+## Performance Analytics
 
 ### Real-time Metrics
 
@@ -248,7 +248,7 @@ Journalit scores each trade on:
 
 ---
 
-## 🛠️ Advanced Features
+## Advanced Features
 
 ### Batch Import
 
@@ -280,7 +280,7 @@ Journalit scores each trade on:
 
 ---
 
-## ⚙️ Settings & Preferences
+## Settings & Preferences
 
 ### Trade Entry Settings
 
@@ -304,7 +304,7 @@ Number Format: Decimal places, thousand separator
 
 ---
 
-## 🆘 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -345,7 +345,7 @@ Settings → Journalit → Data → Validate Data Integrity
 
 ---
 
-## 📱 Mobile Trade Logging
+## Mobile Trade Logging
 
 ### Mobile-Optimized Interface
 
@@ -365,6 +365,6 @@ Settings → Journalit → Data → Validate Data Integrity
 
 ---
 
-**Ready to start logging like a pro?** 📝
+**Ready to start logging like a pro?**
 
 Next: Explore [Analytics](Analytics) to turn your trade logs into actionable insights!

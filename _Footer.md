@@ -1,4 +1,4 @@
-[🐛 Report Issues](https://github.com/Cursivez/journalit/issues) | [💬 Join Discord](https://discord.gg/AkSw3D9h8b) | [📧 Email Support](mailto:support@journalit.com) | [🎯 Beta Program](Home#-beta-testing-program)
+[Report Issues](https://github.com/Cursivez/journalit/issues) | [Join Discord](https://discord.gg/AkSw3D9h8b) | [Email Support](mailto:support@journalit.com) | [Beta Program](Home#beta-testing-program)
 
 ---
 

@@ -2,7 +2,7 @@
 
 The Journalit dashboard is your command center for trading analytics. Get real-time insights into your performance, identify patterns, and track your progress toward trading goals.
 
-## 🎯 Dashboard Components
+## Dashboard Components
 
 ### Performance Overview
 - **Account Balance** - Real-time P&L tracking
@@ -25,7 +25,7 @@ The Journalit dashboard is your command center for trading analytics. Get real-t
 
 ---
 
-## 🎨 Customizable Widgets
+## Customizable Widgets
 
 ### Available Widgets
 
@@ -58,7 +58,7 @@ Widget Settings → Appearance
 
 ---
 
-## 📊 Analytics Features
+## Analytics Features
 
 ### Performance Metrics
 
@@ -104,7 +104,7 @@ Comparison View: Side-by-side account comparison
 
 ---
 
-## 🎨 Visual Customization
+## Visual Customization
 
 ### Themes & Appearance
 
@@ -137,7 +137,7 @@ Animations: Smooth, Fast, None
 
 ---
 
-## 📈 Real-Time Updates
+## Real-Time Updates
 
 ### Live Data Sync
 
@@ -148,9 +148,9 @@ Animations: Smooth, Fast, None
 - Performance metrics recalculate automatically
 
 **Sync Status Indicators**
-- ✅ **Green** - Data is current and synced
-- 🟡 **Yellow** - Sync in progress
-- 🔴 **Red** - Connection issue or outdated data
+- **Green** - Data is current and synced
+- **Yellow** - Sync in progress
+- **Red** - Connection issue or outdated data
 
 ### Performance Optimization
 
@@ -166,7 +166,7 @@ Animations: Smooth, Fast, None
 
 ---
 
-## 🎯 Goal Tracking
+## Goal Tracking
 
 ### Setting Trading Goals
 
@@ -201,7 +201,7 @@ Alert Level: When below 1%
 
 ---
 
-## 🔧 Dashboard Settings
+## Dashboard Settings
 
 ### General Settings
 
@@ -238,7 +238,7 @@ Settings → Journalit → Dashboard
 
 ---
 
-## 🆘 Dashboard Troubleshooting
+## Dashboard Troubleshooting
 
 ### Common Issues
 
@@ -285,7 +285,7 @@ Settings → Journalit → Dashboard → Advanced → Export Settings
 
 ---
 
-## 📱 Mobile Experience
+## Mobile Experience
 
 ### Mobile-Optimized Layout
 
@@ -303,6 +303,6 @@ Settings → Journalit → Dashboard → Advanced → Export Settings
 
 ---
 
-**Master your trading performance with the Journalit dashboard!** 📊 
+**Master your trading performance with the Journalit dashboard!** 
 
 Next: Explore [Trade Logging](Trade-Logging) to learn how to record your trades effectively.

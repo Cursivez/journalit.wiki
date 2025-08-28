@@ -2,7 +2,7 @@
 
 Transform your trading data into actionable insights with Journalit's comprehensive analytics suite.
 
-## 📊 Core Analytics
+## Core Analytics
 
 ### Performance Metrics
 
@@ -43,7 +43,7 @@ Transform your trading data into actionable insights with Journalit's comprehens
 
 ---
 
-## 📈 Advanced Analytics
+## Advanced Analytics
 
 ### Statistical Analysis
 
@@ -81,7 +81,7 @@ Transform your trading data into actionable insights with Journalit's comprehens
 
 ---
 
-## 🎯 Custom Reports
+## Custom Reports
 
 ### Report Templates
 
@@ -130,7 +130,7 @@ Transform your trading data into actionable insights with Journalit's comprehens
 
 ---
 
-## 📊 Interactive Charts
+## Interactive Charts
 
 ### Performance Charts
 
@@ -180,7 +180,7 @@ Transform your trading data into actionable insights with Journalit's comprehens
 
 ---
 
-## 🧠 Behavioral Analytics
+## Behavioral Analytics
 
 ### Psychology Tracking
 
@@ -216,7 +216,7 @@ Transform your trading data into actionable insights with Journalit's comprehens
 
 ---
 
-## 🎛️ Customizable Dashboards
+## Customizable Dashboards
 
 ### Dashboard Components
 
@@ -252,7 +252,7 @@ Transform your trading data into actionable insights with Journalit's comprehens
 
 ---
 
-## 📤 Export & Sharing
+## Export & Sharing
 
 ### Export Options
 
@@ -281,7 +281,7 @@ Transform your trading data into actionable insights with Journalit's comprehens
 
 ---
 
-## 🎯 Goal Tracking & Benchmarking
+## Goal Tracking & Benchmarking
 
 ### Goal Management
 
@@ -317,7 +317,7 @@ Transform your trading data into actionable insights with Journalit's comprehens
 
 ---
 
-## 🔧 Analytics Configuration
+## Analytics Configuration
 
 ### Settings & Preferences
 
@@ -359,7 +359,7 @@ Update Frequency: Real-time, Daily, Weekly
 
 ---
 
-## 🆘 Analytics Troubleshooting
+## Analytics Troubleshooting
 
 ### Common Issues
 
@@ -386,7 +386,7 @@ Update Frequency: Real-time, Daily, Weekly
 
 ---
 
-## 📱 Mobile Analytics
+## Mobile Analytics
 
 ### Mobile-Optimized Views
 
@@ -406,6 +406,6 @@ Update Frequency: Real-time, Daily, Weekly
 
 ---
 
-**Ready to unlock insights from your trading data?** 📊
+**Ready to unlock insights from your trading data?**
 
 Next: Learn about [Account Management](Account-Management) to track multiple portfolios and accounts effectively!

@@ -2,7 +2,7 @@
 
 Welcome to the official documentation for Journalit, a professional-grade trading journal plugin for Obsidian that transforms your vault into a comprehensive trading analytics platform.
 
-## 🚀 Quick Navigation
+## Quick Navigation
 
 ### Getting Started
 - [Installation Guide](Installation) - Download and setup instructions
@@ -32,18 +32,18 @@ Welcome to the official documentation for Journalit, a professional-grade tradin
 - [API Reference](API-Reference) - Developer documentation
 - [Migration Guide](Migration) - Import from other trading journals
 
-## 🎯 What is Journalit?
+## Overview
 
 Journalit is a **local-first trading journal plugin** for Obsidian that provides:
 
-- **📊 Comprehensive Analytics** - Performance charts, drawdown analysis, win rates
-- **🔒 Local Data Storage** - All data stays secure in your Obsidian vault
-- **🎨 Customizable Dashboard** - Drag-and-drop widgets and layouts
-- **📱 NO CODE Required** - Simple setup and configuration
-- **🔄 Real-time Updates** - Live performance tracking
-- **🌐 Community Integration** - Connect with other traders
+- **Comprehensive Analytics** - Performance charts, drawdown analysis, win rates
+- **Local Data Storage** - All data stays secure in your Obsidian vault
+- **Customizable Dashboard** - Drag-and-drop widgets and layouts
+- **No Code Required** - Simple setup and configuration
+- **Real-time Updates** - Live performance tracking
+- **Community Integration** - Connect with other traders
 
-## 🏆 Key Benefits
+## Key Features
 
 ### For Day Traders
 - Fast trade entry with keyboard shortcuts
@@ -63,28 +63,27 @@ Journalit is a **local-first trading journal plugin** for Obsidian that provides
 - **Multiple asset classes** - Forex, stocks, crypto, futures support
 - **Psychology tracking** - Monitor emotions and behavioral patterns
 
-## 📈 Current Status
+## Current Status
 
 **Version:** 1.3.1-beta.3  
 **Status:** Beta Testing (100 traders)  
 **Beta Benefits:** 50% lifetime discount when we launch
 
-## 🆘 Need Help?
+## Support
 
 - **Discord Community**: [Join our server](https://discord.gg/AkSw3D9h8b) for real-time support
 - **Email Support**: support@journalit.com
 - **GitHub Issues**: [Report bugs](https://github.com/Cursivez/journalit/issues)
-- **Documentation**: You're reading it! 📖
 
-## 🎁 Beta Testing Program
+## Beta Testing Program
 
 **Currently accepting 100 serious traders for beta testing.**
 
 **Beta testers receive:**
-- ✨ Lifetime 50% discount when we launch
-- 🎯 Direct input on feature development  
-- ⚡ Early access to new features
-- 🤝 Personal migration assistance
+- Lifetime 50% discount when we launch
+- Direct input on feature development  
+- Early access to new features
+- Personal migration assistance
 
 **Requirements:**
 - Active trader with existing journal/notes
@@ -93,4 +92,4 @@ Journalit is a **local-first trading journal plugin** for Obsidian that provides
 
 ---
 
-*Built with ♥ for the trading community*
+*Built for the trading community*

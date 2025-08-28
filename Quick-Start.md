@@ -2,7 +2,7 @@
 
 Get your trading journal up and running in under 5 minutes with this step-by-step guide.
 
-## ⚡ 60-Second Setup
+## 60-Second Setup
 
 ### 1. Open Journalit (10 seconds)
 - Click the **Journalit icon** in your Obsidian ribbon (left sidebar)
@@ -22,11 +22,11 @@ The wizard will guide you through:
 - Add any notes about your trade psychology
 - Save your trade
 
-**That's it!** Your trading journal is now active. 🎉
+**That's it!** Your trading journal is now active.
 
 ---
 
-## 📋 Detailed First Steps
+## Detailed First Steps
 
 ### Step 1: Launch the Onboarding Wizard
 
@@ -95,7 +95,7 @@ The dashboard provides immediate insights into your trading:
 
 ---
 
-## 🎯 Essential Features to Try
+## Essential Features to Try
 
 ### Daily Review Notes
 Create structured daily reviews to improve your trading:
@@ -120,7 +120,7 @@ Deep dive into your trading statistics:
 
 ---
 
-## 🛠️ Essential Settings to Configure
+## Essential Settings to Configure
 
 ### 1. Display Preferences
 **Settings** → **Journalit** → **Display**
@@ -142,7 +142,7 @@ Deep dive into your trading statistics:
 
 ---
 
-## 📚 What's Next?
+## What's Next?
 
 Now that you're set up, explore these advanced features:
 
@@ -153,7 +153,7 @@ Now that you're set up, explore these advanced features:
 
 ---
 
-## 🆘 Common First-Time Issues
+## Common First-Time Issues
 
 ### Trade Notes Don't Appear
 - Check that the plugin is enabled in Settings → Community Plugins
@@ -177,7 +177,7 @@ Now that you're set up, explore these advanced features:
 
 ---
 
-## 🎉 You're Ready to Trade!
+## You're Ready to Trade!
 
 Congratulations! Your trading journal is now configured and ready to help you become a better trader.
 
