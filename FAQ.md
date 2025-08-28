@@ -23,7 +23,7 @@ Get quick answers to the most common questions about Journalit.
 ## Data & Privacy
 
 ### Q: Where is my trading data stored?
-**A:** Your primary data is always stored locally in your Obsidian vault. If you enable cloud sync, an encrypted backup is stored in our secure servers.
+**A:** Your primary data is always stored locally in your Obsidian vault. If you enable trade sync, only your synced trades are stored in our secure servers.
 
 ### Q: Is my trading data secure?
 **A:** Yes! We use:
@@ -96,7 +96,7 @@ We're working on direct API integrations with popular brokers.
 ## Pricing & Beta Program
 
 ### Q: How much will Journalit cost after beta?
-**A:** Final pricing hasn't been announced, but beta testers get 50% off for life. Pricing will be competitive with other professional trading journals ($10-30/month range).
+**A:** Final pricing hasn't been announced, but beta testers get 50% off for life. Pricing will be around $18USD/month, so for beta testers it will be $9USD/month when we launch. NOTE: this is ONLY for features which require our servers, such as our trade syncing etc.
 
 ### Q: What do I get as a beta tester?
 - Free access during beta period (4+ weeks)
