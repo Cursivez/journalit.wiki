@@ -9,13 +9,13 @@
 ## Core Features
 * [Dashboard](Dashboard)
 * [Features](Features)
-* [Trade Logging](Features:-Trade-Logging)
-* [Analytics](Features:-Analytics)
-* [Account Management](Features:-Account-Management)
-* [Backend Sync](Features:-Backend-Sync)
-* [Custom Fields](Features:-Custom-Fields)
-* [Performance Tracking](Features:-Performance-Tracking)
-* [Data Export](Features:-Data-Export)
+* [[Trade Logging|Features:-Trade-Logging]]
+* [[Analytics|Features:-Analytics]]
+* [[Account Management|Features:-Account-Management]]
+* [[Backend Sync|Features:-Backend-Sync]]
+* [[Custom Fields|Features:-Custom-Fields]]
+* [[Performance Tracking|Features:-Performance-Tracking]]
+* [[Data Export|Features:-Data-Export]]
 
 ## Customization
 * [Settings](Settings)
