@@ -72,7 +72,7 @@ Journalit is a **local-first trading journal plugin** for Obsidian that provides
 ## Support
 
 - **Discord Community**: [Join our server](https://discord.gg/AkSw3D9h8b) for real-time support
-- **Email Support**: support@journalit.com
+- **Email Support**: contact@journalit.co
 - **GitHub Issues**: [Report bugs](https://github.com/Cursivez/journalit/issues)
 
 ## Beta Testing Program

@@ -226,7 +226,7 @@ We're working on direct API integrations with popular brokers.
 ### Q: How do I get help?
 **Multiple support channels:**
 - **Discord**: [Join our server](https://discord.gg/AkSw3D9h8b) for real-time help
-- **Email**: support@journalit.com
+- **Email**: contact@journalit.co
 - **GitHub**: [Report bugs](https://github.com/Cursivez/journalit/issues)
 - **Documentation**: This wiki
 

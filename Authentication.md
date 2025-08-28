@@ -211,7 +211,7 @@ Settings → Journalit → Authentication → Advanced → Refresh Token
 - Get real-time support from the team
 
 **Email Support**
-- Contact: support@journalit.com
+- Contact: contact@journalit.co
 - Include: Your email address and error details
 - Response time: Within 24 hours
 

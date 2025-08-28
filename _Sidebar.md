@@ -16,8 +16,6 @@
   * [Custom Fields](Features:-Custom-Fields)
   * [Performance Tracking](Features:-Performance-Tracking)
   * [Data Export](Features:-Data-Export)
-* [Trade Logging](Trade-Logging)
-* [Analytics](Analytics)
 
 ## Customization
 * [Settings](Settings)
@@ -31,5 +29,5 @@
 
 ## Support
 * [Discord Community](https://discord.gg/AkSw3D9h8b)
-* [Email Support](mailto:support@journalit.com)
+* [Email Support](mailto:contact@journalit.co)
 * [Report Issues](https://github.com/Cursivez/journalit/issues)

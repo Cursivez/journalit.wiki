@@ -116,7 +116,7 @@ To verify your installation:
 If you encounter issues during installation:
 
 - **Discord**: Join our [Discord server](https://discord.gg/AkSw3D9h8b) for real-time help
-- **Email**: Contact support@journalit.com
+- **Email**: Contact contact@journalit.co
 - **GitHub**: [Report installation issues](https://github.com/Cursivez/journalit/issues)
 
 ## Next Steps

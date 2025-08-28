@@ -437,7 +437,7 @@ Cloud backups (if sync enabled):
 - Screen sharing available
 
 **Email Support**
-- support@journalit.com
+- contact@journalit.co
 - Include system information
 - Attach screenshots/logs
 - Response within 24 hours
