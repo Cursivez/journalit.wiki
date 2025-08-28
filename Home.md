@@ -1,5 +1,8 @@
 # Journalit Trading Journal Plugin
 
+> **⚠️ Documentation Work in Progress**  
+> These docs are currently being updated and verified. Information may be incomplete or inaccurate. Please check back soon for finalized documentation.
+
 Welcome to the official documentation for Journalit, a professional-grade trading journal plugin for Obsidian that transforms your vault into a comprehensive trading analytics platform.
 
 ## Quick Navigation
