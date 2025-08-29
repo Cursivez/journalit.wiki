@@ -7,14 +7,14 @@
 * [Migration Guide](Migration)
 
 ## Core Features
-* [Dashboard](Dashboard)
-* [Trade Logging](Features%3A-Trade-Logging)
-* [Analytics](Features%3A-Analytics)
-* [Account Management](Features%3A-Account-Management)
-* [Backend Sync](Features%3A-Backend-Sync)
-* [Custom Fields](Features%3A-Custom-Fields)
-* [Performance Tracking](Features%3A-Performance-Tracking)
-* [Data Export](Features%3A-Data-Export)
+* [Trading Dashboard](Trading-Dashboard)
+* [Account Management](Account-Management)
+* [Adding Trades Manually](Adding-Trades-Manually)
+* [Trade Notes](Trade-Notes)
+* [Review Notes](Review-Notes)
+* [Trade Log](Trade-Log)
+* [Customisability via Settings](Customisability-via-Settings)
+* [Trade Sync](Trade-Sync)
 
 ## Customization
 * [Settings](Settings)
