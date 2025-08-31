@@ -1,6 +1,6 @@
 # Trade Notes: Your Path to Better Trading
 
-Here's the thing about trade notes - they're not just documentation, they're your secret weapon for trading improvement. Most traders make the same mistakes over and over because they never properly review what went wrong. With Journalit's trade notes system, you'll catch patterns you're missing and turn every loss into a lesson.
+Here's the thing about trade notes, they're not just documentation, they're your secret weapon for trading improvement. Most traders make the same mistakes over and over because they never properly review what went wrong. With Journalit's trade notes system, you'll catch patterns you're missing and turn every loss into a lesson.
 
 ## Why Trade Notes Actually Matter
 
@@ -9,8 +9,10 @@ Don't worry about keeping elaborate journals by hand anymore. Journalit automati
 Each trade note becomes a complete story of your decision-making process. You get visual charts, entry/exit timelines, P&L calculations, and most importantly, structured reflection tools that guide you toward better trading habits.
 
 ## Trade Editing Made Simple
+<img width="892" height="170" alt="image" src="https://github.com/user-attachments/assets/b7b60dee-1c5a-44e6-a69b-052a93b15a0f" />
+<img width="677" height="1182" alt="image" src="https://github.com/user-attachments/assets/0e2da581-e453-4a4f-ba4e-0771ba3da46e" />
 
-Here's where Journalit shines - you can edit any trade details right from the note itself. Instead of hunting through spreadsheets or platform histories, just click the edit button and update:
+Here's where Journalit shines, you can edit any trade details right from the note itself. Instead of hunting through spreadsheets or platform histories, just click the edit button and update:
 
 - Entry and exit prices and times
 - Position sizes and direction
@@ -22,6 +24,7 @@ Here's where Journalit shines - you can edit any trade details right from the no
 The system automatically recalculates your P&L and updates all related metrics instantly. No more manual math or wondering if your numbers are accurate.
 
 ## Loss Review: Learning from Losses
+<img width="899" height="1418" alt="image" src="https://github.com/user-attachments/assets/c9891d8d-b128-499d-8d75-628d23928ff3" />
 
 This is where the magic happens for improvement. Don't just move on from losing trades - use them as learning opportunities. The Loss Review system appears automatically for any trade that closes at a loss, guiding you through a structured reflection process.
 
@@ -34,9 +37,16 @@ You'll work through customizable sections that help you identify:
 
 Instead of beating yourself up about losses, you'll turn them into data points that make you a better trader. The system tracks your review completion, so you can see which losses you've properly analyzed and which ones still need attention.
 
-## Smart Navigation Between Trades
+### Customise the Loss Review according to YOUR needs
+<img width="1011" height="800" alt="image" src="https://github.com/user-attachments/assets/0ca2b29a-f29f-4e39-9c5f-39eb98b45f5b" />
+<img width="950" height="1131" alt="image" src="https://github.com/user-attachments/assets/1afa103d-9bdc-4dad-ad5e-ab74d0587180" />
 
-Here's something most trading platforms don't give you - intelligent navigation between related trades. When you're reviewing a trade note, you can instantly jump to:
+By going into Journalit's settings you can FULLY customise the Loss Review to ask questions which help YOU. I have put in a template which is really good for starting out but eventually you would need to adjust it to your own needs and style.
+
+## Smart Navigation Between Trades
+<img width="906" height="336" alt="image" src="https://github.com/user-attachments/assets/75dd7868-c346-4aef-bb49-61e39542c331" />
+
+Here's something most trading platforms don't give you, intelligent navigation between related trades. When you're reviewing a trade note, you can instantly jump to:
 
 - Other trades from the same day using the timeline view
 - Your Daily Review (DRC) where you planned these trades
@@ -55,7 +65,7 @@ Don't worry about remembering the market conditions or your mindset during a tra
 - **Performance Metrics**: Immediate P&L, percentage returns, and position statistics
 - **Trade Classification**: See instantly if this was a breakout, reversal, or continuation trade
 
-The visual elements aren't just pretty - they help you spot patterns in your successful trades that you can replicate, and warning signs in your losing trades that you can avoid.
+The visual elements aren't just pretty, they help you spot patterns in your successful trades that you can replicate, and warning signs in your losing trades that you can avoid.
 
 ## Trade Metadata That Matters
 
@@ -70,16 +80,20 @@ Instead of generic trade logs, you get rich metadata that actually helps with an
 This metadata becomes powerful when aggregated. You'll see which setups work best for you, which mistakes cost you the most money, and which market conditions align with your profitable trading.
 
 ## Review Status Tracking
+<img width="912" height="107" alt="image" src="https://github.com/user-attachments/assets/20bab3c2-e267-4b55-8cd8-30f56b6c106f" />
+<img width="902" height="101" alt="image" src="https://github.com/user-attachments/assets/0bf473c4-0e68-435f-8a50-c20440fce80a" />
 
-Here's a simple but crucial feature - mark trades as "reviewed" once you've properly analyzed them. This prevents important trades from slipping through the cracks and ensures you're learning from every significant win or loss.
+Here's a simple but crucial feature, mark trades as "reviewed" once you've properly analyzed them. This prevents important trades from slipping through the cracks and ensures you're learning from every significant win or loss. It is located at the bottom of each trade note.
 
 The system tracks when you marked each trade as reviewed, helping you maintain discipline around your post-trade analysis routine.
 
 ## Integration with Daily Reviews
 
-Your trade notes don't exist in isolation - they connect directly to your Daily Review (DRC) system. When you planned trades in your morning DRC, you can navigate directly to those actual trade notes to see how execution matched planning.
+Your trade notes don't exist in isolation, they connect directly to your Daily Review (DRC) system. When you planned trades in your morning DRC, you can navigate directly to those actual trade notes to see how execution matched planning.
 
 This connection is where real improvement happens. You'll see gaps between your plans and your actions, helping you either improve your planning or your execution discipline.
+
+You can find out more about the DRC in [Review Notes](Review-Notes).
 
 ## Custom Fields for Your Trading Style
 
@@ -93,10 +107,12 @@ Don't worry about being locked into someone else's idea of important trade data.
 
 These custom fields integrate seamlessly with the loss review system and broader performance analytics.
 
+You can find out more about custom fields in [Customisability via Settings](Customisability-via-Settings).
+
 ## The Bottom Line
 
-Trade notes in Journalit aren't busy work - they're your competitive advantage. Every successful trader develops systems for learning from their trades. Instead of building spreadsheets and manual processes, you get a purpose-built system that makes trade analysis effortless and insightful.
+Trade notes in Journalit aren't busy work, they're your competitive advantage. Every successful trader develops systems for learning from their trades. Instead of building spreadsheets and manual processes, you get a purpose-built system that makes trade analysis effortless and insightful.
 
-Your trades become more than just wins and losses - they become a database of trading intelligence that helps you identify what's working, what isn't, and what specific changes will make you more profitable.
+Your trades become more than just wins and losses, they become a database of trading intelligence that helps you identify what's working, what isn't, and what specific changes will make you more profitable.
 
-The goal isn't perfect trades (impossible) - it's consistent improvement through systematic reflection. Trade notes make that reflection structured, comprehensive, and actually useful for becoming a better trader.
+The goal isn't perfect trades (impossible), it's consistent improvement through systematic reflection. Trade notes make that reflection structured, comprehensive, and actually useful for becoming a better trader.
