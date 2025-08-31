@@ -1,16 +1,14 @@
 # Trade Notes: Your Path to Better Trading
 
-Here's the thing about trade notes - most trading journals lock you into their idea of what matters. Journalit is completely different. Every trade note is fundamentally a markdown file with structured trade data at the top and unlimited space below for whatever analysis your trading brain needs.
+Here's the thing about trade notes, most trading journals lock you into their idea of what matters. Journalit is completely different. Every trade note is fundamentally a markdown file with structured trade data at the top and unlimited space below for whatever analysis your trading brain needs.
 
 ## Your Infinite Trading Canvas
 
 This is what sets Journalit apart from every other trading journal. You're not stuck with someone else's template or limited fields. Every trade note gives you:
 
-**A structured view at the top** - Clean, consistent display of your essential trade data (P&L, timing, setup, etc.) that automatically syncs from MetaTrader or manual entry.
+**A structured view at the top**: Clean, consistent display of your essential trade data (P&L, timing, setup, etc.) that automatically syncs from MetaTrader or manual entry.
 
-**Unlimited markdown space below** - Your personal canvas for whatever analysis matters to you. Want to add detailed chart analysis with multiple screenshots? Go ahead. Need to embed a video of your trade execution? No problem. Want to write extensive psychology notes? The space is yours.
-
-![Screenshot placeholder - Trade note showing unlimited markdown space]
+**Unlimited markdown space below**: Your personal canvas for whatever analysis matters to you. Want to add detailed chart analysis with multiple screenshots? Go ahead. Need to embed a video of your trade execution? No problem. Want to write extensive psychology notes? The space is yours.
 
 **This means you can:**
 - Add unlimited images, charts, and screenshots
@@ -21,8 +19,6 @@ This is what sets Journalit apart from every other trading journal. You're not s
 - Use standard markdown formatting (tables, lists, headers, etc.)
 - Copy and paste anything from anywhere into your analysis
 
-![Screenshot placeholder - Example of extensively customized trade note]
-
 Think of it as having the structured data capture of a professional trading platform combined with the flexibility of a personal notebook. You get both the consistency you need for analysis and the freedom to capture insights however you think best.
 
 ## Different Types of Trade Notes
@@ -31,15 +27,11 @@ Here's what makes Journalit's system powerful - it automatically creates differe
 
 **OPEN Trades** - For positions you're currently holding. These notes update in real-time and show your unrealized P&L, time in trade, and any adjustments you make while the position is active.
 
-![Screenshot placeholder - OPEN trade note example]
-
 **CLOSED Trades** - Your completed trades with full P&L analysis, execution details, and post-trade reflection. This is where most of your learning happens.
-
-![Screenshot placeholder - CLOSED trade note example]
 
 **MISSED Trades** - Setups you identified but didn't take. These are crucial for understanding opportunity costs and pattern recognition improvements.
 
-![Screenshot placeholder - MISSED trade note example]
+**BREAKEVEN Trades** - Trades which ended up breakeven.
 
 ## Trade Editing Made Simple
 <img width="800" alt="Trade editing interface" src="https://github.com/user-attachments/assets/b7b60dee-1c5a-44e6-a69b-052a93b15a0f" />
