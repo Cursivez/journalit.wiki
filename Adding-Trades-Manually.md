@@ -15,7 +15,7 @@ Don't worry about which method you choose - they all open the same comprehensive
 
 ## The Three-Tab System
 
-<img width="507" height="48" alt="image" src="https://github.com/user-attachments/assets/e70d0251-f7f0-474c-a48f-9ed5e4d67d92" />
+<img width="800" alt="Trade form three-tab system" src="https://github.com/user-attachments/assets/e70d0251-f7f0-474c-a48f-9ed5e4d67d92" />
 
 Instead of cramming everything into one overwhelming form, Journalit breaks manual entry into three focused tabs:
 
@@ -40,7 +40,7 @@ Here's where you add the strategic context that makes your journal valuable:
 - **Tags** - Custom tags for filtering and analysis later
 
 ### Advanced Tab - The Extras
-This tab contains custom fields you've created via the custom fields tab in Journalit's settings. 
+This tab contains custom fields you've created via the custom fields tab in Journalit's settings. Find out more in [Customisability via Settings](Customisability-via-Settings).
 
 ## Smart Field Behavior
 
@@ -56,7 +56,7 @@ The form adapts based on your choices, which speeds up entry significantly:
 
 ## Entry Methods: Simple vs Advanced
 
-<img width="519" height="1004" alt="image" src="https://github.com/user-attachments/assets/e932140e-84d6-49ef-8bb0-c35f42df98f8" />
+<img width="800" alt="Simple vs Advanced entry methods" src="https://github.com/user-attachments/assets/e932140e-84d6-49ef-8bb0-c35f42df98f8" />
 
 You've got two ways to enter your price and timing data:
 
@@ -68,7 +68,7 @@ Switch between modes using the toggle in the entry/exit section. Don't overthink
 
 ## P&L Calculation Modes
 
-<img width="532" height="202" alt="image" src="https://github.com/user-attachments/assets/1da40589-58d8-4e85-8cfe-ee9b7c3ff13b" />
+<img width="800" alt="P&L calculation modes" src="https://github.com/user-attachments/assets/1da40589-58d8-4e85-8cfe-ee9b7c3ff13b" />
 
 Here's something that trips up new users: Journalit can calculate your P&L automatically or let you enter it directly.
 
@@ -90,7 +90,7 @@ The form organizes images automatically into folders by date and ticker. You can
 
 ## Validation and Error Prevention
 
-<img width="532" height="178" alt="image" src="https://github.com/user-attachments/assets/ff9ab61d-1e4b-4faa-a952-76bf59a67be1" />
+<img width="800" alt="Form validation and error indicators" src="https://github.com/user-attachments/assets/ff9ab61d-1e4b-4faa-a952-76bf59a67be1" />
 
 The form won't let you save incomplete trades. Required fields are marked with red asterisks, and you'll see error counts on each tab if something's missing.
 
@@ -98,7 +98,7 @@ Pay attention to the error indicators - they show up as red numbers on the tab l
 
 ## Time-Saving Shortcuts
 
-<img width="530" height="216" alt="image" src="https://github.com/user-attachments/assets/14534d65-67d8-467c-a3c5-ce92c0208c55" />
+<img width="800" alt="Missed trade toggle and shortcuts" src="https://github.com/user-attachments/assets/14534d65-67d8-467c-a3c5-ce92c0208c55" />
 
 **Missed Trades Toggle**: At the top of the Basic tab, there's a "Missed Trade" toggle. Use this for setups you should have taken but didn't. It changes the file naming and organization.
 

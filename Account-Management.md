@@ -3,7 +3,7 @@
 Here's the thing about managing multiple trading accounts, it's not just about tracking balances. You need to see the complete picture of your trading capital across different account types, understand how each account performs, and keep tabs on drawdown limits and profit targets. That's exactly what Journalit's account management does for you.
 
 ## Account Dashboard - Your Portfolio Command Center
-![Account Dashboard](https://github.com/user-attachments/assets/e9c5cf0b-d6db-4582-8af4-140cdde27c2d)
+<img width="800" alt="Account Dashboard overview" src="https://github.com/user-attachments/assets/e9c5cf0b-d6db-4582-8af4-140cdde27c2d" />
 
 Don't worry about jumping between different accounts to see what's happening. The Account Dashboard gives you a bird's eye view of everything in one place.
 
@@ -24,7 +24,7 @@ Your demo accounts, evaluation challenges, and funded accounts all get organized
 When Journalit detects new trading activity from MetaTrader, it automatically prompts you to link those account IDs to your existing account notes. Instead of manually trying to match up account numbers, you just confirm which account is which and you're done.
 
 ## Individual Account Pages - Deep Dive Analysis
-![Account Page](https://github.com/user-attachments/assets/78166464-33ae-4fe3-9c13-15d9486bb169)
+<img width="800" alt="Individual account page analysis" src="https://github.com/user-attachments/assets/78166464-33ae-4fe3-9c13-15d9486bb169" />
 
 Here's where account management gets powerful. Each account gets its own dedicated page with everything you need to understand that specific account's performance.
 
@@ -42,7 +42,7 @@ Instead of hoping you remember your profit targets, the system tracks them for y
 
 **Transaction Management**
 
-![Transactions](https://github.com/user-attachments/assets/5e95291d-a050-4a49-88f8-6dfc9505c480)
+<img width="800" alt="Account transaction management" src="https://github.com/user-attachments/assets/5e95291d-a050-4a49-88f8-6dfc9505c480" />
 
 Adding deposits and withdrawals is dead simple. Click the plus "+" button in the top right of an account page, enter the amount and date, and it automatically updates your account balance calculations. No need to manually adjust running balances or worry about getting the math wrong.
 
@@ -90,7 +90,7 @@ For prop firm traders, staying compliant isn't optional. The account pages autom
 
 **Creating New Accounts**
 
-![Create Account](https://github.com/user-attachments/assets/17b290ce-0a93-43d6-a8b1-3783f19b8dfa)
+<img width="800" alt="Create new account modal" src="https://github.com/user-attachments/assets/17b290ce-0a93-43d6-a8b1-3783f19b8dfa" />
 
 Click the plus "+" button in the top right of the Account Dashboard and you'll get a modal that walks you through account creation. Name it something meaningful (like "FTMO $100K Challenge"), set the account type, initial balance, and any drawdown or profit target rules.
 
@@ -100,7 +100,7 @@ If you already have trading accounts but haven't connected them to Journalit yet
 
 **Customizing Account Types**
 
-![Dashboard Settings](https://github.com/user-attachments/assets/4b64c658-2d88-45e7-8e0a-91b503fc5bc3)
+<img width="800" alt="Account dashboard settings" src="https://github.com/user-attachments/assets/4b64c658-2d88-45e7-8e0a-91b503fc5bc3" />
 
 Don't settle for generic categories. By clicking the three dots "..." in the top right of the Account Dashboard you can access the Account dashboard settings. You can define custom account types that match your specific trading situation, which makes filtering and analysis much more relevant to your actual trading setup. You can decide which account types are included in the account dashboards metrics or excluded. You can even rearrange the order of the account types being displayed in the account dashboard.
 

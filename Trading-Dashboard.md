@@ -3,7 +3,7 @@
 Here's the thing about dashboards, most of them suck. They're either too cluttered with useless data or too basic to actually help you improve your trading. Journalit's Trading Dashboard is different. It gives you exactly what you need to see your performance at a glance and dig deeper where it matters.
 
 ## What You're Looking At
-![Trading Dashboard](https://github.com/user-attachments/assets/47aad6ac-4c8b-4dbe-b3ca-97337705dc48)
+<img width="800" alt="Trading Dashboard interface overview" src="https://github.com/user-attachments/assets/47aad6ac-4c8b-4dbe-b3ca-97337705dc48" />
 
 Your Trading Dashboard is split into two main areas that work together to tell your trading story:
 
@@ -52,7 +52,7 @@ Shows how much you're down from your account peaks. This is crucial for understa
 Your last 10 trades in a clean table format. Perfect for quickly checking your recent performance without digging into individual trade notes.
 
 ## Making It Yours
-![Edit Dashboard](https://github.com/user-attachments/assets/d162eb22-11b1-4603-9604-526d6244fa5f)
+<img width="800" alt="Dashboard edit layout controls" src="https://github.com/user-attachments/assets/d162eb22-11b1-4603-9604-526d6244fa5f" />
 
 Here's where Journalit gets smart - you can customize everything. Click the **Edit Layout** button in the top right and suddenly you can:
 
@@ -64,7 +64,7 @@ Here's where Journalit gets smart - you can customize everything. Click the **Ed
 The system remembers your layout, so once you get it set up the way you like, it stays that way.
 
 ## Filtering Your Data
-![Filters](https://github.com/user-attachments/assets/ffd5858f-5ade-46b2-bffc-4407bebcf626)
+<img width="800" alt="Dashboard filtering options" src="https://github.com/user-attachments/assets/ffd5858f-5ade-46b2-bffc-4407bebcf626" />
 
 Don't want to see everything at once? The filter controls let you narrow down what you're looking at:
 
