@@ -35,6 +35,47 @@ Get quick answers to the most common questions about Journalit.
 ### Q: Can you see my trading strategies?
 **A:** No. We do not have access to any of your trading strategies.
 
+### Q: What data does Journalit actually send to your servers?
+**A:** Only two types of data are sent to our servers:
+- **Onboarding information** - Only if you agree to send it at the end of the setup process
+- **Trade sync data** - Raw broker reports that need parsing (only when you use trade sync feature)
+
+We collect **no usage analytics, crash reports, or telemetry**. Everything else stays completely local in your vault.
+
+### Q: Can I verify what network requests Journalit makes?
+**A:** Absolutely! We recommend:
+- **Network monitoring** with tools like Wireshark to see exactly what data is sent
+- **Separate vault** with internet access blocked (works perfectly for offline use)
+- **Firewall rules** to block specific domains if you want granular control
+
+If you use trade sync, you'll only see requests to our parsing server and back - no other external connections.
+
+### Q: What file permissions does Journalit have?
+**A:** Like all Obsidian plugins, Journalit has access to:
+- **File system operations** - Can read/write files in your vault
+- **Network capabilities** - Can make external requests
+- **Full vault access** - This is how Obsidian's permission model works
+
+However, Journalit only accesses files with specific frontmatter properties (trade notes, review notes, etc.). Unfortunately, there's no way to verify this without source code review.
+
+### Q: How can I use Journalit privately?
+**A:** Several approaches work perfectly:
+- **Offline mode** - Use everything except trade sync without internet
+- **Separate vault** - Create dedicated vault with blocked internet access
+- **Network monitoring** - Monitor traffic to verify no unexpected connections
+- **Firewall blocking** - Block specific domains while allowing others
+
+### Q: Will the source code ever be available for review?
+**A:** When Journalit is published to the official Obsidian plugin directory, the Obsidian team will review the source code for malicious behaviour. This provides some third-party verification.
+
+We understand the privacy concerns with closed-source plugins, and we're exploring options for increased transparency whilst protecting our business model.
+
+### Q: What about future AI features?
+**A:** Any AI features will be:
+- **Completely opt-in** with clear warnings about what data gets sent where
+- **Explicitly documented** in terms of privacy implications
+- **Optional** - never required for core functionality
+
 ### Q: What happens if I stop using the plugin?
 **A:** Your data remains in your Obsidian vault as standard markdown files. You can export or continue using your trade notes without the plugin. The great thing about this is that means you can use this with any plugin inside of obsidian!
 
