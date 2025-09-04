@@ -1,10 +1,12 @@
 # Trade Sync
 
-Here's the thing about Trade Sync - it's your secret weapon for never having to manually log trades again. Instead of copying data from MetaTrader reports into your journal, the system automatically pulls your completed trades from the backend server and creates beautiful markdown files in your vault.
+Here's the thing about Trade Sync, it's your secret weapon for never having to manually log trades again. Instead of copying data from broker reports into your journal, the system automatically pulls your completed trades from the backend server and creates beautiful markdown files in your vault.
+
+*NOTE: We currently ONLY support MetaTrader 5 reports in ENGLISH. More platforms/broker support will be added in the future*
 
 ## How It Actually Works
 
-Don't worry about the technical complexity - Trade Sync handles everything behind the scenes. Here's what happens when you hit that sync button:
+Don't worry about the technical complexity, Trade Sync handles everything behind the scenes. Here's what happens when you hit that sync button:
 
 **Step 1: Fresh Data Fetch**
 The system first triggers your FTP server to pull the latest trade reports from MetaTrader. This ensures you're getting the most current data, not yesterday's trades.
@@ -19,7 +21,7 @@ Here's where things get clever - Trade Sync builds an in-memory cache of all you
 When Trade Sync discovers trades from a new MetaTrader account, it doesn't just dump them in a folder labeled "Unknown Account." Instead, it opens a smart dialog asking you to either create a new account profile or link the trades to an existing one. You stay in control.
 
 **Step 5: Perfect File Creation**
-Every synced trade becomes a properly formatted markdown file with complete frontmatter, positioned in the right week folder, with the correct naming convention. No manual file organization required.
+Every synced trade becomes a properly formatted markdown file with complete frontmatter, positioned in the right week folder, with the correct naming convention. No manual file organisation required.
 
 ## Why You'll Love Automated Trade Logging
 
@@ -81,6 +83,6 @@ Instead of panicking about 401 errors, just re-authenticate in the plugin settin
 
 The real power comes from setting it up once and forgetting about it. Enable auto-sync, connect your MetaTrader accounts, and let the system handle the boring data entry work.
 
-You'll spend your time analyzing trades and improving your strategy instead of copying numbers from one screen to another. That's the whole point - automate the tedious stuff so you can focus on becoming a better trader.
+You'll spend your time analysing trades and improving your strategy instead of copying numbers from one screen to another. That's the whole point - automate the tedious stuff so you can focus on becoming a better trader.
 
-Trade Sync turns your vault into a living record of your trading activity, with every position automatically documented, organized, and ready for analysis. No more excuses about incomplete data or missing trades.
+Trade Sync turns your vault into a living record of your trading activity, with every position automatically documented, organised, and ready for analysis. No more excuses about incomplete data or missing trades.

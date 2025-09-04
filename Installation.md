@@ -1,6 +1,6 @@
 # Installing Journalit
 
-You'll need Obsidian with community plugins enabled. If you're new to Obsidian plugins, don't worry - we'll guide you through everything.
+You'll need Obsidian with community plugins enabled. If you're new to Obsidian, don't worry we'll guide you through everything.
 
 ## What you need first
 
@@ -15,7 +15,7 @@ BRAT handles beta plugins like Journalit. It's the fastest way to get up and run
 **First, get BRAT:**
 1. In Obsidian, open Settings (the gear icon)
 2. Go to Community Plugins → Browse  
-3. Search for "BRAT" and install it
+3. Search for "BRAT" and install the one by "TfTHacker"
 4. Enable BRAT in your plugins list
 
 **Then, add Journalit:**
@@ -28,7 +28,7 @@ BRAT handles beta plugins like Journalit. It's the fastest way to get up and run
 **Finally, turn it on:**
 1. Back to Settings → Community Plugins
 2. Find "Journalit" and toggle it on
-3. You'll see the Journalit icon appear in your ribbon
+3. You'll see the Journalit icons appear in your ribbon sidebar
 
 That's it. Takes about 2 minutes total.
 
@@ -70,6 +70,7 @@ For the best experience with Journalit, configure these Obsidian settings:
 1. **Settings** → **Editor** → **Display**
    - Set **"Properties in document"** to **Hidden**
    - This prevents trade metadata from cluttering your notes
+   - You can still edit all of these via Journalit's UI
 
 2. **Settings** → **Files & Links**
    - Enable **"Automatically update internal links"**
@@ -77,18 +78,18 @@ For the best experience with Journalit, configure these Obsidian settings:
 
 ### Initial Configuration
 
-1. After enabling the plugin, you'll see the Journalit icon in your ribbon
-2. Click the icon to open the onboarding wizard
+1. After enabling the plugin, you'll see the Journalit icons in your ribbon
+2. The onboarding wizard will open immediately upon installation
 3. Follow the guided setup to configure your first trading account
 
 ## Make sure it worked
 
 You'll know Journalit installed correctly when:
-- The Journalit icon appears in your left sidebar ribbon
+- The Journalit icons appears in your left sidebar ribbon
 - Settings → Journalit opens the plugin settings  
-- Clicking the ribbon icon opens the onboarding wizard
+- The onboarding wizard opens
 
-**Don't see the icon?** Check that the plugin is enabled in Settings → Community Plugins.
+**Don't see the icons?** Check that the plugin is enabled in Settings → Community Plugins.
 
 **Can't find the settings?** Restart Obsidian and try again.
 
@@ -97,7 +98,7 @@ You'll know Journalit installed correctly when:
 ### BRAT Plugin Not Found
 - Ensure Community Plugins are enabled
 - Try refreshing the plugin browser
-- Manually search for "BRAT" or "Beta Reviewers Auto-update Tool"
+- Manually search for "BRAT" or "TfTHacker"
 
 ### Repository Not Found Error
 - Double-check the repository URL: `Cursivez/journalit`

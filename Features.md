@@ -8,7 +8,7 @@ Most people jump straight to the pretty charts. That's backwards. You need data 
 
 **[Trade Logging](Features:-Trade-Logging)** is where you'll spend most of your time. The form is fast - designed for traders who need to log 20+ trades per day without slowing down. But it's also deep enough to capture your psychology, screenshots, and all the context you'll need later when you're trying to figure out why that setup stopped working.
 
-You can log trades manually (recommended for beginners), import from CSV files, or if you're running MetaTrader 5, we'll sync everything automatically. The key is building the habit first, then optimizing the workflow.
+You can log trades manually (recommended for beginners), import from CSV files, or if you're running MetaTrader 5, we'll sync everything automatically. The key is building the habit first, then optimising the workflow.
 
 **Why this exists:** Because Excel sucks for trade logging, and every other tool either oversimplifies or overcomplicate things. You need something that captures both the numbers AND the story behind each trade.
 
@@ -40,7 +40,7 @@ The real benefit isn't the backup - it's being able to check your journal on you
 
 **[Custom Fields](Features:-Custom-Fields)** - Every trader tracks something different. Scalpers care about execution speed, swing traders care about fundamental catalysts, options traders need Greeks. Add whatever fields matter to YOUR trading, with dropdown menus and validation rules so your data stays clean.
 
-**[Performance Tracking](Features:-Performance-Tracking)** goes beyond basic P&L. Set realistic goals (5% per month, not 50%), track your progress, and compare against benchmarks. The behavioral analysis tracks patterns in your psychology that correlate with performance.
+**[Performance Tracking](Features:-Performance-Tracking)** goes beyond basic P&L. Set realistic goals (5% per month, not 50%), track your progress, and compare against benchmarks. The behavioural analysis tracks patterns in your psychology that correlate with performance.
 
 **[Data Export](Features:-Data-Export)** is crucial for tax season and portfolio reporting. Export to CSV for your accountant, generate PDF reports for investors, or use the APIs to connect with other tools in your trading stack.
 
@@ -50,7 +50,7 @@ The real benefit isn't the backup - it's being able to check your journal on you
 
 **Swing Traders:** You have time for detailed analysis, so use it. Log comprehensive trade notes, upload chart screenshots, track how fundamental events affect your positions. The multi-week position monitoring keeps you aware of time decay and opportunity cost.
 
-**Options Traders:** Greeks tracking is built-in, with expiration calendars and volatility analysis. The strategy analyzer handles complex multi-leg positions properly (unlike most tools that just show P&L without context).
+**Options Traders:** Greeks tracking is built-in, with expiration calendars and volatility analysis. The strategy analyser handles complex multi-leg positions properly (unlike most tools that just show P&L without context).
 
 **Portfolio Managers:** Multi-account support with client-level reporting. Risk analytics at the portfolio level, not just individual positions. Professional-looking reports you can actually send to clients.
 

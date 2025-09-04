@@ -31,13 +31,13 @@ You can also track volume metrics like Total Trades, Winning Trades, and Losing 
 
 ## Dashboard Widgets You Can Add
 
-The bottom section is where you customize your view. Think of widgets like apps on your phone - add the ones that help you, ignore the rest.
+The bottom section is where you customise your view. Think of widgets like apps on your phone - add the ones that help you, ignore the rest.
 
 ### Cumulative P&L Chart
 Shows your account growth (or decline) over time. This is your trading equity curve, and it's the most honest representation of your performance. You want to see this trending up and to the right, with manageable dips along the way.
 
 ### Performance Calendar
-Ever wonder if you trade better on certain days? This calendar shows your daily P&L with color coding. Green days, red days, and everything in between. You'll quickly spot patterns - like maybe you should avoid trading on Fridays or that you're consistently profitable on Wednesdays.
+Ever wonder if you trade better on certain days? This calendar shows your daily P&L with colour coding. Green days, red days, and everything in between. You'll quickly spot patterns - like maybe you should avoid trading on Fridays or that you're consistently profitable on Wednesdays.
 
 ### Daily Performance Bar Chart
 Similar to the calendar but in bar chart format. Shows your P&L for each trading day, making it easy to spot your best and worst days. Great for identifying streaks and understanding your consistency.
@@ -54,11 +54,11 @@ Your last 10 trades in a clean table format. Perfect for quickly checking your r
 ## Making It Yours
 <img width="800" alt="Dashboard edit layout controls" src="https://github.com/user-attachments/assets/d162eb22-11b1-4603-9604-526d6244fa5f" />
 
-Here's where Journalit gets smart - you can customize everything. Click the **Edit Layout** button in the top right and suddenly you can:
+Here's where Journalit gets smart - you can customise everything. Click the **Edit Layout** button in the top right and suddenly you can:
 
 - **Drag metrics around** in the top section to put the most important ones first
 - **Add or remove metrics** based on what you actually care about  
-- **Resize and rearrange widgets** in the bottom section like you're organizing your workspace
+- **Resize and rearrange widgets** in the bottom section like you're organising your workspace
 - **Remove widgets** that aren't helping you improve
 
 The system remembers your layout, so once you get it set up the way you like, it stays that way.
@@ -91,7 +91,7 @@ If you're new to this, start simple:
 3. **Add the Cumulative P&L chart** - This shows if you're trending in the right direction.
 4. **Include the Performance Calendar** - Start spotting patterns in when you trade well.
 
-Instead of trying to optimize everything at once, pick one metric that needs improvement and focus on that. Once you fix it, move to the next one.
+Instead of trying to optimise everything at once, pick one metric that needs improvement and focus on that. Once you fix it, move to the next one.
 
 The dashboard works best when you check it regularly but don't obsess over daily movements. Weekly reviews are perfect - frequent enough to catch problems early, not so frequent that you make emotional decisions based on short-term noise.
 

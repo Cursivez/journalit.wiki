@@ -39,7 +39,7 @@ The **Drawdown Chart** shows you how deep your worst losing streaks go. This hel
 
 Here's what you can put on your dashboard and why you'd want to:
 
-**Account Summary** - Your basic numbers at a glance. Change the colors if you want, but green for profit and red for loss is pretty universal for a reason.
+**Account Summary** - Your basic numbers at a glance. Change the colours if you want, but green for profit and red for loss is pretty universal for a reason.
 
 **Performance Chart** - This is your trading heartbeat. You can switch between timeframes (daily, weekly, monthly) and chart types. Stick with line charts unless you have a good reason not to.
 
@@ -59,7 +59,7 @@ Here's what you can put on your dashboard and why you'd want to:
 
 You can drag widgets around like you're rearranging furniture. Grab them, move them, resize them by dragging the corners. It's pretty intuitive.
 
-Here's the thing though - don't go crazy with customization right away. Start with the default setup, use it for a few weeks, then move stuff around when you know what you actually look at.
+Here's the thing though - don't go crazy with customisation right away. Start with the default setup, use it for a few weeks, then move stuff around when you know what you actually look at.
 
 **Quick Setup Tips:**
 - Put your most-checked widgets at the top
@@ -122,7 +122,7 @@ You've got four options:
 
 **High Contrast** - If you have vision issues or just want maximum readability. Everything pops.
 
-**Custom** - Build your own color scheme. Pro tip: test it with real data before committing. What looks good empty might be terrible with actual numbers.
+**Custom** - Build your own colour scheme. Pro tip: test it with real data before committing. What looks good empty might be terrible with actual numbers.
 
 ### Chart Settings That Actually Matter
 Stick with **green for profit, red for loss**. I know it's not creative, but your brain is already wired for this. Don't fight it.
@@ -186,7 +186,7 @@ Here's the thing about trading goals - most people set the wrong ones. They focu
 **Behavioral Goals** are where the real improvement happens. "I will not revenge trade after a loss" or "I will risk exactly 2% per trade, no more." These goals change how you trade, not just what you achieve.
 
 ### How Goal Tracking Works
-You set your goal, timeframe, and warning levels. The system tracks your progress with progress bars that change color:
+You set your goal, timeframe, and warning levels. The system tracks your progress with progress bars that change colour:
 
 **Green** - You're on track or ahead
 **Yellow** - You're behind but can still catch up  
@@ -211,7 +211,7 @@ Go to **Settings → Journalit → Dashboard** and set these:
 Don't mess with animation speed unless it bothers you. "Normal" works fine.
 
 ### Adding and Removing Widgets
-Click the gear icon in the dashboard header. You'll see checkboxes for every widget. Check what you want, uncheck what you don't. Each widget has its own settings for colors, data sources, and display preferences.
+Click the gear icon in the dashboard header. You'll see checkboxes for every widget. Check what you want, uncheck what you don't. Each widget has its own settings for colours, data sources, and display preferences.
 
 **Pro tip:** Start with everything enabled, use the dashboard for a few weeks, then remove the widgets you never look at. You'll be surprised how many you don't actually need.
 

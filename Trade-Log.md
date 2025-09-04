@@ -1,6 +1,6 @@
 # Trade Log
 
-Here's the thing about the Trade Log - it's your command center for analyzing every trade you've ever taken. Think of it as your trading history laid out in a way that actually makes sense, not just a boring list of numbers.
+Here's the thing about the Trade Log, it's your command center for analysing every trade you've ever taken. Think of it as your trading history laid out in a way that actually makes sense, not just a boring list of numbers. The trade log makes it so that you don't need to waste a bunch of time finding what you are looking for in your folders. It allows for easy navigation for all of your trades and review notes.
 
 ## What You'll Actually Use This For
 
@@ -10,7 +10,9 @@ Don't worry about complex analytics tools or spreadsheets. The Trade Log gives y
 
 ### The View Selector - Your Time Machine
 
-At the top, you'll see a dropdown that says "View". This isn't just decoration - it completely changes how you analyze your trades:
+At the top left, you'll see a dropdown that says "View". This isn't just decoration - it completely changes how you analyse your trades:
+
+<img width="800" alt="Trade log view selector dropdown showing different time analysis options" src="image-13.png" />
 
 **Trades View**: Shows every single trade in a table format. Use this when you want to dig into individual trade details, compare specific entries, or just browse through your recent activity.
 
@@ -34,7 +36,7 @@ Instead of overwhelming you with every possible metric, the Trade Log focuses on
 
 **Win Rate**: Your success percentage. But don't obsess over this number - a 40% win rate with good risk management often beats an 80% win rate with poor position sizing.
 
-**P&L**: Your actual profit and loss. This is color-coded (green for profits, red for losses) because your brain processes visual cues faster than numbers.
+**P&L**: Your actual profit and loss. This is colour-coded (green for profits, red for losses) because your brain processes visual cues faster than numbers.
 
 ### Performance Indicators - Your Best and Worst Moments
 
@@ -70,7 +72,7 @@ When you're in Trades view, you get a comprehensive table that shows:
 
 ### Date Range Filter
 
-Use the date picker to focus on specific periods. Don't try to analyze everything at once - pick a recent month or quarter and dig deep.
+Use the date picker to focus on specific periods. Don't try to analyse everything at once - pick a recent month or quarter and dig deep.
 
 ### Hierarchical Navigation
 
@@ -101,20 +103,6 @@ Switch to Months view and look at the last 6-12 months. You'll start seeing patt
 
 Use the Trades view and look at the Setups column. Hover over the badges to see which setups you're actually using. Are your favorite setups your most profitable ones? Often they're not, and this is eye-opening.
 
-## Performance Optimization Features
-
-### Lazy Loading for Large Datasets
-
-Don't worry if you have thousands of trades - the Trade Log uses smart loading that only processes what you're actually viewing. With over 200 trades, it switches to virtualization so everything stays snappy.
-
-### Real-Time Updates
-
-When you create, edit, or delete trades, the Trade Log automatically refreshes. No need to manually reload or worry about stale data.
-
-### Memory Efficient
-
-The system caches frequently accessed data but clears it when your trades change. This means fast performance without eating up your computer's memory.
-
 ## Pro Tips for Better Analysis
 
 **Focus on Periods, Not Individual Trades**: Instead of obsessing over one bad trade, look at weekly or monthly patterns. Individual trades are just data points - periods reveal trends.
@@ -123,12 +111,10 @@ The system caches frequently accessed data but clears it when your trades change
 
 **Study Your Performance Indicators**: Those trophy and warning icons aren't random. They're calculated based on actual P&L performance within each timeframe. Pay attention to them.
 
-**Don't Ignore Open Trades**: The system shows ongoing trades differently (marked as OPEN with duration showing "ongoing"). Keep an eye on these - they're your current risk exposure.
-
 **Look Beyond Win Rate**: A month with 30% win rate but positive P&L is better than 70% win rate with negative P&L. The Trade Log helps you see both metrics together.
 
 ## What This Replaces
 
-Instead of maintaining separate spreadsheets, using complex trading software, or trying to remember what happened when, the Trade Log gives you everything in one place. It's not trying to be a replacement for your broker's reports - it's designed to help you learn and improve as a trader.
+Instead of maintaining separate spreadsheets, using complex trading software, or trying to remember what happened when, the Trade Log gives you everything in one place. It's not trying to be a replacement for your broker's reports, it's designed to help you learn and improve as a trader.
 
-The difference is that this focuses on the psychological and strategic aspects of your trading, not just the accounting. Your broker tells you what happened - the Trade Log helps you understand why and how to do better next time.
+The difference is that this focuses on the psychological and strategic aspects of your trading, not just the accounting. Your broker tells you what happened, the Trade Log helps you understand why and how to do better next time.

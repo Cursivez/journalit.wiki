@@ -4,10 +4,10 @@ Let's get your trading journal running in under 5 minutes. No fluff, just the es
 
 ## 60-Second Setup
 
-### 1. Open Journalit (10 seconds)
-Click the **Journalit icon** in your Obsidian ribbon (left sidebar). The onboarding wizard will pop up automatically.
+### 1. Download Journalit
+Once you download Journalit, following the [installation](Installation) guide, the onboarding wizard will pop up automatically.
 
-### 2. Complete Onboarding (3 minutes)
+### 2. Complete Onboarding (2 minutes)
 You'll walk through:
 - **Welcome** - Quick feature overview
 - **Authentication** - Connect to Journalit services (skip if you want)
@@ -16,7 +16,7 @@ You'll walk through:
 - **Completion** - You're good to go!
 
 ### 3. Create Your First Trade (1 minute)
-Click **"Create New Trade"** from the ribbon menu, fill in your trade details (symbol, entry, exit), add notes about what you were thinking, and save it.
+Click **"Create New Trade"** from the ribbon menu on the left-hand side, fill in your trade details (symbol, entry, exit), add notes about what you were thinking, and save it.
 
 **Done!** Your trading journal is live.
 
@@ -28,7 +28,7 @@ Click **"Create New Trade"** from the ribbon menu, fill in your trade details (s
 
 When you first open Journalit, you'll see the onboarding wizard:
 
-![Onboarding Wizard](https://via.placeholder.com/600x400/7c3aed/ffffff?text=Onboarding+Wizard)
+<img width="800" alt="Journalit onboarding wizard welcome screen with setup options" src="image-14.png" />
 
 **Here's what you'll set up:**
 - Trading account details (name, starting balance, currency)
@@ -45,18 +45,17 @@ When you first open Journalit, you'll see the onboarding wizard:
 
 **Risk Management Settings:**
 - **Maximum Drawdown**: Set your risk limits (10% is common)
-- **Daily Loss Limit**: Maximum loss per day (2% keeps you safe)
-- **Position Size**: Default position sizing method
+- **Profit Targets**: Set your profit targets for each account
 
-Don't worry about getting these perfect - you can change them later.
+Don't worry about getting these perfect, you can change them later.
 
 ### Step 3: Create Your First Trade Note
 
 Journalit creates **trade notes** as markdown files in your Obsidian vault. Here's how:
 
 1. **Create New Trade**
-   - Click the ribbon icon → "New Trade"
-   - Or use Command Palette: `Ctrl/Cmd + P` → "Journalit: New Trade"
+   - Click the ribbon icon → "Add New Trade"
+   - Or use Command Palette: `Ctrl/Cmd + P` → "Journalit: Add New Trade"
 
 2. **Fill Trade Details**
    ```
@@ -103,7 +102,7 @@ Create structured daily reviews to actually improve your trading:
 Don't skip this - daily reviews separate profitable traders from everyone else.
 
 ### Trade Log Analysis
-See all your trades in one organized place:
+See all your trades in one organised place:
 
 1. Click **Trade Log** in the ribbon menu
 2. Filter trades by date, symbol, or outcome
@@ -123,7 +122,7 @@ Dig into your trading statistics:
 ### 1. Display Preferences
 **Settings** → **Journalit** → **Display**
 - Enable/disable trade metadata in notes
-- Configure chart colors and themes
+- Configure chart colours and themes
 - Set default dashboard layout
 
 ### 2. Trade Entry Settings

@@ -218,7 +218,7 @@ Settings → Journalit → Authentication → Advanced → Refresh Token
 **Common Solutions**
 1. Try authentication in incognito/private browser
 2. Temporarily disable browser extensions
-3. Check if your organization blocks external APIs
+3. Check if your organisation blocks external APIs
 4. Restart Obsidian after authentication
 
 ---

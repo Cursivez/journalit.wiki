@@ -1,44 +1,73 @@
 # Review Notes: Your Trading Development Power Tools
 
-Here's the thing about trading reviews - they're not just some fancy homework assignment. These are your power tools for turning messy trading experiences into systematic growth. Think of them as your personal trading laboratory where you dissect what happened and engineer what comes next.
+Here's the thing about trading reviews, they're not just some fancy homework assignment. These are your power tools for turning messy trading experiences into systematic growth. Think of them as your personal trading laboratory where you dissect what happened and engineer what comes next.
+
+## Types of Review Notes
+
+Journalit provides a comprehensive review system that covers every time horizon of your trading development:
+
+**Daily Report Cards (DRCs)** - Your daily trading reality check with preparation, trades, and review tabs that keep you grounded and growing every session.
+
+**Weekly Reviews** - Step back from daily noise to see patterns emerge across multiple trading sessions. Perfect for identifying what's working and what needs adjustment.
+
+**Monthly Reviews** - Strategic deep dives into your trading approach. Move beyond individual trades to evaluate your entire methodology and longer-term development.
+
+**Quarterly Reviews** - *Coming soon*. Seasonal analysis and goal setting for sustained trading business growth.
+
+**Yearly Reviews** - *Coming soon*. Annual performance analysis and strategic planning for your trading career progression.
+
+All review types are fully customisable through Journalit's settings (Monthly Review customisability coming soon). Tailor the questions, checklists, and structure to match your specific development needs and trading style. Learn more about customisation options in [Customisability via Settings](Customisability-via-Settings).
 
 ## Daily Report Cards (DRCs): Your Trading Reality Check
 
-Don't worry about the formal name - DRCs are basically your daily trading diary that actually makes sense. Every trading day gets its own note with three focused sections that keep you grounded and growing.
+Don't worry about the formal name, DRCs are basically your daily trading diary that actually makes sense. Every trading day gets its own note with three focused sections that keep you grounded and growing.
 
 ### The Preparation Tab: Setting Yourself Up to Win
 
 Before you even touch a chart, you're already winning or losing. The preparation section forces you to get your head straight:
 
-**Pre-trade Checklist**: You get customizable checklist items that you can modify in your settings. Instead of hoping you remember everything, you've got a systematic approach. Check off each item before you start trading - things like "Market conditions analyzed" or "Risk parameters set."
-
-**Market Forecast**: Here's where you document what you think will happen across multiple timeframes (Daily, 4H, 1H, 30M, plus any custom timeframes you've configured). You can attach chart screenshots to each timeframe, so you're not just writing vague predictions - you're backing them up with visual evidence.
-
-**Bias and Key Levels**: Don't just guess where the market might go - document your directional bias and mark your key support and resistance levels. The system lets you categorize levels by importance (High, Medium, Low), so you know which ones actually matter.
-
 **Previous Day Goals Review**: Your goals from yesterday automatically appear here. Instead of forgetting what you planned to work on, you're immediately reminded and can check off what you achieved.
+
+**Pre-trade Checklist**: You get customisable checklist items that you can [modify in your settings](Customisability-via-Settings). Instead of hoping you remember everything, you've got a systematic approach. Check off each item before you start trading, things like "Market conditions analysed" or "Risk parameters set."
+<img width="800" alt="Pre-trade checklist with customizable items for systematic trading preparation" src="image.png" />
+
+**Market Forecast**: Here's where you document what you think will happen across multiple timeframes (Daily, 4H, 1H, 30M, plus any custom timeframes you've configured). You can attach chart screenshots to each timeframe, so you're not just writing vague predictions, you're backing them up with visual evidence.
+<img width="800" alt="Market forecast section showing multiple timeframes with chart screenshot capability" src="image-1.png" />
+
+**Bias and Key Levels**: Don't just guess where the market might go, document your directional bias and mark your key support and resistance levels. The system lets you categorise levels by importance (High, Medium, Low), so you know which ones actually matter.
+<img width="800" alt="Bias and key levels section for documenting directional bias and support/resistance levels" src="image-2.png" />
+<img width="800" alt="Key levels categorization showing importance levels (High, Medium, Low)" src="image-3.png" />
 
 ### The Trades Tab: Where Numbers Meet Reality
 
-This isn't just a boring trade log - it's your performance dashboard that shows you what actually happened versus what you planned.
+This isn't just a boring trade log, it's your performance dashboard that shows you what actually happened versus what you planned.
 
-**Live Trade Statistics**: See your win rate, P&L, and trade count update in real-time as you execute trades. No more wondering "Am I having a good day?" - the numbers are right there.
+**Performance Charts**: See your cumulative P&L and Drawdown charts based on your days performance.
+<img width="800" alt="Performance charts displaying cumulative P&L and drawdown based on daily performance" src="image-5.png" />
 
-**Trade Quality Ratings**: After each trade, you assign yourself a grade (A, B, C). Here's the key: you're not grading the outcome (profit/loss), you're grading your execution. Did you follow your plan? Did you manage risk properly? This separation between process and outcome is crucial for development.
+**Trade Statistics**: See your win rate, P&L, and trade count as you execute trades. No more wondering "Am I having a good day?" the numbers are right there.
+<img width="800" alt="Trade statistics showing win rate, P&L, and trade count for the trading day" src="image-6.png" />
 
-**Direct Trade Access**: Click on any trade to jump directly to that trade's detailed note. Instead of hunting through files, you've got instant navigation to your detailed trade analysis.
+**Direct Trade Access**: Click on any trade to jump directly to that trade's detailed note. Instead of hunting through files, you've got instant navigation to your detailed trade analysis for each trade of that day.
+<img width="800" alt="Direct trade access allowing quick navigation to detailed trade notes" src="image-7.png" />
 
 ### The Review Tab: Where Growth Actually Happens
 
 This is where you stop being busy and start being productive. The review section forces you to extract lessons from your day:
 
-**Performance Grades**: Rate your mental game and technical execution separately. Was your analysis spot-on but your emotions all over the place? You'll see it clearly here.
+**Performance Grades**: After each day, you assign yourself a grade (A, B, C). Here's the key: you're not grading the outcome (profit/loss), you're grading your execution (technical game) and your psychology (mental game). Did you follow your plan? Did you manage risk properly? Did you let your emotions take over? This separation between process and outcome is crucial for development.
+<img width="800" alt="Performance grading system for execution (technical) and psychology (mental) game" src="image-8.png" />
 
-**Review Questions**: Answer customizable questions about your trading day. Instead of generic "How did I do?" prompts, you can configure questions that target your specific development areas.
+**Missed Trades**: Easily see your missed trades of the day and review why you missed them.
+<img width="800" alt="Missed trades section for reviewing and analyzing why trades were missed" src="image-9.png" />
+
+**Review Questions**: Answer customisable questions about your trading day. Instead of generic "How did I do?" prompts, you can [configure](Customisability-via-Settings) questions that target your specific development areas.
+<img width="800" alt="Review questions section with customizable prompts for trading day analysis" src="image-10.png" />
 
 **Tomorrow's Goals**: Set specific, actionable goals for your next session. These automatically carry forward to the next day's preparation section, creating a continuous improvement loop.
+<img width="800" alt="Tomorrow's goals section for setting actionable objectives for next trading session" src="image-11.png" />
 
-**End-of-Day Chart Review**: Upload screenshots of how the day played out. Compare your morning forecast against evening reality - this visual feedback is incredibly powerful for improving your market reading skills.
+**End-of-Day Chart Review**: Upload screenshots of how the day played out. Compare your morning forecast against evening reality, this visual feedback is incredibly powerful for improving your market reading skills. *The uploaded images will appear at the top of the Review page*.
 
 ## Weekly Reviews: The Bigger Picture Emerges
 

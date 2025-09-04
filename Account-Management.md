@@ -17,7 +17,7 @@ Here's what really matters: you can see your combined performance metrics across
 
 **Account Type Breakdowns**
 
-Your demo accounts, evaluation challenges, and funded accounts all get organized automatically. Each account type gets its own section with relevant metrics. Demo accounts focus on learning progress, evaluation accounts track challenge requirements, and funded accounts show real money performance.
+Your demo accounts, evaluation challenges, and funded accounts all get organised automatically. Each account type gets its own section with relevant metrics. Demo accounts focus on learning progress, evaluation accounts track challenge requirements, and funded accounts show real money performance.
 
 **Smart Account Linking**
 
@@ -54,7 +54,7 @@ Here's what separates serious traders from gamblers - proper risk analysis. Each
 
 **Account Types That Actually Matter**
 
-Instead of generic categories, you can customize account types that match your trading reality. Demo, Evaluation, Funded are built-in, but you can add your own like "FTMO Phase 1" or "Personal Live" through the custom options system.
+Instead of generic categories, you can customise account types that match your trading reality. Demo, Evaluation, Funded are built-in, but you can add your own like "FTMO Phase 1" or "Personal Live" through the custom options system.
 
 **Automatic Data Integration**
 
@@ -62,7 +62,7 @@ Don't worry about manually entering trade data. When your MetaTrader accounts ar
 
 **Portfolio-Level Insights**
 
-Here's the game-changer: you can analyze performance across all accounts or filter by specific account types. Want to see how all your funded accounts are performing versus your evaluation challenges? Just filter the dashboard view.
+Here's the game-changer: you can analyse performance across all accounts or filter by specific account types. Want to see how all your funded accounts are performing versus your evaluation challenges? Just filter the dashboard view.
 
 **Billing and Cost Tracking**
 
@@ -104,4 +104,4 @@ If you already have trading accounts but haven't connected them to Journalit yet
 
 Don't settle for generic categories. By clicking the three dots "..." in the top right of the Account Dashboard you can access the Account dashboard settings. You can define custom account types that match your specific trading situation, which makes filtering and analysis much more relevant to your actual trading setup. You can decide which account types are included in the account dashboards metrics or excluded. You can even rearrange the order of the account types being displayed in the account dashboard.
 
-Here's the bottom line: account management in Journalit isn't about creating more work for you. It's about making your multi-account trading setup more organized, your risk management more systematic, and your performance analysis more insightful. Instead of juggling numbers across different platforms, you get everything in one place with automated calculations and visual insights that actually help you make better trading decisions.
+Here's the bottom line: account management in Journalit isn't about creating more work for you. It's about making your multi-account trading setup more organised, your risk management more systematic, and your performance analysis more insightful. Instead of juggling numbers across different platforms, you get everything in one place with automated calculations and visual insights that actually help you make better trading decisions.

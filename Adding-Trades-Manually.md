@@ -86,7 +86,7 @@ Instead of taking screenshots after the fact, develop a habit of capturing image
 - **Exit screenshots**: What triggered your exit, any price action worth noting
 - **Trade confirmations**: From your broker platform
 
-The form organizes images automatically into folders by date and ticker. You can drag-and-drop multiple images at once, and they'll be properly named and stored.
+The form organises images automatically into folders by date and ticker. You can drag-and-drop multiple images at once, and they'll be properly named and stored.
 
 ## Validation and Error Prevention
 
@@ -100,7 +100,7 @@ Pay attention to the error indicators - they show up as red numbers on the tab l
 
 <img width="800" alt="Missed trade toggle and shortcuts" src="https://github.com/user-attachments/assets/14534d65-67d8-467c-a3c5-ce92c0208c55" />
 
-**Missed Trades Toggle**: At the top of the Basic tab, there's a "Missed Trade" toggle. Use this for setups you should have taken but didn't. It changes the file naming and organization.
+**Missed Trades Toggle**: At the top of the Basic tab, there's a "Missed Trade" toggle. Use this for setups you should have taken but didn't. It changes the file naming and organisation.
 
 **Account Memory**: The form remembers your last-used account and asset type, so subsequent trades start with sensible defaults.
 

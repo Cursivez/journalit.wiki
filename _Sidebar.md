@@ -16,11 +16,6 @@
 * [Customisability via Settings](Customisability-via-Settings)
 * [Trade Sync](Trade-Sync)
 
-## Customization
-* [Settings](Settings)
-* [Templates](Templates)
-* [Styling](Styling)
-
 ## Reference
 * [Troubleshooting](Troubleshooting)
 * [FAQ](FAQ)
